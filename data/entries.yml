@@ -961,6 +961,22 @@ entries:
   section: null
   tags:
   - closed-models
+  name: OpenAI GPT-6.2 Astra
+  summary: Released Nov 17, 2026. $8 input / $0.40 cached input / $40 output per 1M tokens, input and output 20% below GPT-6 Astra; OpenAI's frontier model for the hardest professional projects, with a 1,050,000-token context window; available in the API, ChatGPT Work and Codex; API model gpt-6.2-astra.
+  url: https://developers.openai.com/api/docs/models/gpt-6.2-astra
+  url_label: OpenAI
+- category: closed-models
+  section: null
+  tags:
+  - closed-models
+  name: OpenAI GPT-6.2 Sol
+  summary: Released Nov 17, 2026. $2 input / $0.10 cached input / $10 output per 1M tokens, unchanged from GPT-6.1 Sol; OpenAI's efficient, versatile model for everyday work, with a 1,050,000-token context window; available in the API, ChatGPT Work and Codex; API model gpt-6.2-sol.
+  url: https://developers.openai.com/api/docs/models/gpt-6.2-sol
+  url_label: OpenAI
+- category: closed-models
+  section: null
+  tags:
+  - closed-models
   name: OpenAI GPT-6 Cyber
   summary: "Released Nov 5, 2026. $20 input / $2 cached / $100 output per 1M tokens; cyber-specialized GPT-6 Astra variant for authorized vulnerability research; 48.5% on ExploitGym (vs GPT-5.6 Cyber 32.1%); rated Critical for cybersecurity; API model gpt-6-cyber, restricted to approved Daybreak Red customers."
   url: https://openai.com/index/introducing-gpt-6-cyber/
@@ -1381,6 +1397,14 @@ entries:
   summary: ''
   url: https://www.anthropic.com/claude/haiku
   url_label: Anthropic
+- category: closed-models
+  section: null
+  tags:
+  - closed-models
+  name: Gemini 4 Neon
+  summary: Released Nov 18, 2026. $3 input / $0.15 cached input / $15 output per 1M tokens; frontier-level intelligence with fast task completion for software engineering, knowledge work and science; 1,048,576-token unified context; Gemini API, AI Studio, Antigravity and Gemini app; API model gemini-4-neon.
+  url: https://ai.google.dev/gemini-api/docs/models/gemini-4-neon
+  url_label: Google
 - category: closed-models
   section: null
   tags:
