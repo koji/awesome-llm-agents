@@ -30,3 +30,8 @@ https://github.com/domeccleston/sharegpt
 
 Find the best GTM APIs. A free, open API at api.datacircle.dev/v1 and an MCP server that agents call with no key.  
 https://datacircle.dev
+
+## Desearch MCP
+
+MCP server that gives AI agents tools for web search and page extraction.  
+https://github.com/Desearch-ai/mcp-desearch
