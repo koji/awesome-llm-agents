@@ -30,3 +30,8 @@ https://github.com/domeccleston/sharegpt
 
 Find the best GTM APIs. A free, open API at api.datacircle.dev/v1 and an MCP server that agents call with no key.  
 https://datacircle.dev
+
+## Kapitsa
+
+Native C++ LLM inference engine for Apple silicon Macs (Metal kernels and the Neural Engine) that serves OpenAI- and Anthropic-compatible APIs and starts coding agents such as Claude Code, Codex and OpenCode on a local model.  
+https://github.com/nace-ai/kapitsa
