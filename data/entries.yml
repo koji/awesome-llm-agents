@@ -1541,6 +1541,14 @@ entries:
   summary: Released Nov 16, 2026. $1.50 input / $4.50 output per 1M tokens; Alibaba's flagship Qwen4 model with native vision and video understanding and a 1M-token context; closed weights, available via QwenCloud and Alibaba Cloud Model Studio; API model qwen4-max.
   url: https://www.alibabagroup.com/en-US/document-2060139246777270272
   url_label: Alibaba
+- category: closed-models
+  section: null
+  tags:
+  - closed-models
+  name: GLM-5.4
+  summary: Released Dec 2, 2026 (API; on the Coding Plan since Nov 23). $1.40 input / $0.26 cached input / $4.40 output per 1M tokens, the same rates as GLM-5.3; Z.ai's flagship with its first Loop Transformer architecture and native vision; 1M-token context, up to 128K output; weights not yet released; API model glm-5.4.
+  url: https://docs.z.ai/guides/overview/pricing
+  url_label: Z.ai
 - category: open-weight-models
   section: null
   tags:
@@ -1564,6 +1572,14 @@ entries:
   name: zai-org/GLM-5.3
   summary: ~320B total / 18B active MoE; first natively multimodal entry in the GLM-5 generation; ~1M context.
   url: https://huggingface.co/zai-org/GLM-5.3
+  url_label: Hugging Face
+- category: open-weight-models
+  section: null
+  tags:
+  - open-weight-models
+  name: Amazon-FMR/Ergo
+  summary: 1.1T total / 55B active MoE; Amazon's first open-weight frontier model, built for agentic coding and professional work; 1M context, 128K max output; weights in MXFP4, MXFP8 and BF16 under the Amazon Ergo Open-Weights License; also on Amazon Bedrock at $1 input / $3 output per 1M tokens.
+  url: https://huggingface.co/Amazon-FMR/Ergo
   url_label: Hugging Face
 - category: open-weight-models
   section: null
