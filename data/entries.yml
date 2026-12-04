@@ -1549,6 +1549,14 @@ entries:
   summary: Released Dec 2, 2026 (API; on the Coding Plan since Nov 23). $1.40 input / $0.26 cached input / $4.40 output per 1M tokens, the same rates as GLM-5.3; Z.ai's flagship with its first Loop Transformer architecture and native vision; 1M-token context, up to 128K output; weights not yet released; API model glm-5.4.
   url: https://docs.z.ai/guides/overview/pricing
   url_label: Z.ai
+- category: closed-models
+  section: null
+  tags:
+  - closed-models
+  name: StepFun Step 5
+  summary: Released Dec 1, 2026. $1.00 input / $0.10 cached input / $2.70 output per 1M tokens; StepFun's flagship model for agentic work (600B total / 27B active sparse MoE), with text, image and video input, a 1M-token context, up to 64K output and five reasoning levels; weights not yet released; API model step-5.
+  url: https://platform.stepfun.ai/docs/en/guides/models/step-5
+  url_label: StepFun
 - category: open-weight-models
   section: null
   tags:
@@ -1580,6 +1588,14 @@ entries:
   name: Amazon-FMR/Ergo
   summary: 1.1T total / 55B active MoE; Amazon's first open-weight frontier model, built for agentic coding and professional work; 1M context, 128K max output; weights in MXFP4, MXFP8 and BF16 under the Amazon Ergo Open-Weights License; also on Amazon Bedrock at $1 input / $3 output per 1M tokens.
   url: https://huggingface.co/Amazon-FMR/Ergo
+  url_label: Hugging Face
+- category: open-weight-models
+  section: null
+  tags:
+  - open-weight-models
+  name: allenai/molmoweb2_27B
+  summary: Fully open family of multimodal web-browsing agents from Ai2 (4B, 9B, 27B; this entry is the 27B, fine-tuned from Qwen3.5-27B); weights, data, code and eval harness public under Apache 2.0; acts from screenshots via tool calls; 94.2% WebVoyager, 75.3% Online-Mind2Web; browsing-specialized, not a general coding model.
+  url: https://huggingface.co/allenai/molmoweb2_27B
   url_label: Hugging Face
 - category: open-weight-models
   section: null
