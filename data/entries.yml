@@ -1577,6 +1577,14 @@ entries:
   section: null
   tags:
   - open-weight-models
+  name: Qwen/Qwen4-35B-A3B
+  summary: Released Dec 3, 2026. 35B total / 3B active MoE (256 experts, 8 routed + 1 shared) with a vision encoder; first open-weight model on the Qwen4 architecture (hybrid linear and sparse attention, shared with Qwen4-Max), built for efficient long-horizon agentic work; native 1M context; Apache 2.0.
+  url: https://huggingface.co/Qwen/Qwen4-35B-A3B
+  url_label: Hugging Face
+- category: open-weight-models
+  section: null
+  tags:
+  - open-weight-models
   name: zai-org/GLM-5.3
   summary: ~320B total / 18B active MoE; first natively multimodal entry in the GLM-5 generation; ~1M context.
   url: https://huggingface.co/zai-org/GLM-5.3
