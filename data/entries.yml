@@ -2811,6 +2811,12 @@ entries:
   name: Mesop
   summary: Create web apps without the complexity of frontend development. Used at Google for rapid AI app development.
   url: https://mesop-dev.github.io/mesop/
+- category: prototyping
+  section: null
+  tags: []
+  name: ThreeNative Studio
+  summary: Chat with an AI agent to build a 3D Three.js game, with a live playable preview and TypeScript source export.
+  url: https://threenative.com/studio/
 - name: Perplexica
   category: tools
   section: null
