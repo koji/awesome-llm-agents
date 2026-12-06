@@ -68,3 +68,8 @@ https://github.com/K-Dense-AI/scientific-agent-skills
 
 Agent skill and hosted MCP server that let a coding agent phone US businesses for bookings and quotes and get back the outcome and transcript.  
 https://github.com/voygr-tech/placecall
+
+## klingai-tech/claude-plugin
+
+Official Kling AI skill pack and hosted OAuth 2.1 MCP server for generating AI videos, images, multi-shot storyboards, reusable Elements, and motion-controlled clips.  
+https://github.com/klingai-tech/claude-plugin
