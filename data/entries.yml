@@ -1557,6 +1557,38 @@ entries:
   summary: Released Dec 1, 2026. $1.00 input / $0.10 cached input / $2.70 output per 1M tokens; StepFun's flagship model for agentic work (600B total / 27B active sparse MoE), with text, image and video input, a 1M-token context, up to 64K output and five reasoning levels; weights not yet released; API model step-5.
   url: https://platform.stepfun.ai/docs/en/guides/models/step-5
   url_label: StepFun
+- category: closed-models
+  section: null
+  tags:
+  - closed-models
+  name: MiniMax M4
+  summary: Released Dec 3, 2026. $0.80 input / $0.05 cached input / $3.10 output per 1M tokens; MiniMax's flagship, a natively multimodal MoE with 2.74T total / 66B active parameters and a 1M-token context; weights to be released after safety evaluations; API model MiniMax-M4.
+  url: https://github.com/MiniMax-AI/MiniMax-M4
+  url_label: MiniMax
+- category: closed-models
+  section: null
+  tags:
+  - closed-models
+  name: MAI-Thinking-1
+  summary: Announced Jun 2, 2026 at Build; in public preview on Microsoft Foundry since Aug 12, 2026. $2.00 input / $0.20 cached input / $8.00 output per 1M tokens (Foundry Global); Microsoft AI's first in-house flagship reasoning model, a sparse MoE with ~1T total / 35B active parameters.
+  url: https://microsoft.ai/models/mai-thinking-1/
+  url_label: Microsoft
+- category: closed-models
+  section: null
+  tags:
+  - closed-models
+  name: MAI Code 2
+  summary: Released Nov 17, 2026 at Ignite, in GitHub Copilot from launch day. Copilot usage pricing: $0.50 input / $2.50 output per 1M tokens at a promotional rate until May 17, 2027 (then $1.00 / $5.00); Microsoft's from-scratch coding MoE (77B active / ~2.8T total), 73.2% on DeepSWE 1.1; 1M-token context in Copilot.
+  url: https://microsoft.ai/news/introducing-mai-code-2-and-mai-code-2-flash/
+  url_label: Microsoft
+- category: closed-models
+  section: null
+  tags:
+  - closed-models
+  name: MAI Code 2 Flash
+  summary: Released Nov 17, 2026 alongside MAI Code 2, in GitHub Copilot including the Free and Student plans. Copilot usage pricing: $0.05 input / $0.25 output per 1M tokens at a promotional rate until May 17, 2027 (then $0.10 / $0.50); lightweight 12B-active coding model for high-volume edits and fixes.
+  url: https://microsoft.ai/news/introducing-mai-code-2-and-mai-code-2-flash/
+  url_label: Microsoft
 - category: open-weight-models
   section: null
   tags:
