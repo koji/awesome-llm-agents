@@ -35,3 +35,8 @@ https://datacircle.dev
 
 Native C++ LLM inference engine for Apple silicon Macs (Metal kernels and the Neural Engine) that serves OpenAI- and Anthropic-compatible APIs and starts coding agents such as Claude Code, Codex and OpenCode on a local model.  
 https://github.com/nace-ai/kapitsa
+
+## Free LLM API Hub
+
+Open dataset (MIT) of free tiers and trial credits for LLM APIs, each entry dated and sourced to the provider's docs, with a no-auth JSON API and an MCP server.  
+https://freellmapihub.com/

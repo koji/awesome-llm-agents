@@ -2885,6 +2885,13 @@ entries:
   url: https://github.com/nace-ai/kapitsa
   tags:
   - tools
+- name: Free LLM API Hub
+  category: tools
+  section: null
+  summary: Open dataset (MIT) of free tiers and trial credits for LLM APIs, each entry dated and sourced to the provider's docs, with a no-auth JSON API and an MCP server.
+  url: https://freellmapihub.com/
+  tags:
+  - tools
 - name: obra/superpowers
   category: skills
   section: null
