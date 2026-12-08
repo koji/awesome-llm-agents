@@ -40,3 +40,8 @@ https://github.com/nace-ai/kapitsa
 
 Open dataset (MIT) of free tiers and trial credits for LLM APIs, each entry dated and sourced to the provider's docs, with a no-auth JSON API and an MCP server.  
 https://freellmapihub.com/
+
+## YPipe
+
+Local-first neuro-symbolic AI platform and MCP client by iunera for compact on-premise models with bundled MCP runtimes and scoped RAG.  
+https://ypipe.com/

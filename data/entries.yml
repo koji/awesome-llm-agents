@@ -2984,3 +2984,8 @@ entries:
   tags:
   - skills
   - mcp
+- name: YPipe
+  category: tools
+  summary: Local-first neuro-symbolic AI platform and MCP client by iunera for compact on-premise models with bundled MCP runtimes and scoped RAG.
+  url: https://ypipe.com/
+  tags: [tools, mcp, local-ai]
