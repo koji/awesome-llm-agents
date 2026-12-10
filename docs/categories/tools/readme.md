@@ -40,3 +40,8 @@ https://github.com/nace-ai/kapitsa
 
 Open dataset (MIT) of free tiers and trial credits for LLM APIs, each entry dated and sourced to the provider's docs, with a no-auth JSON API and an MCP server.  
 https://freellmapihub.com/
+
+## Vidmoat
+
+Hosted AI video editor that LLM agents can drive through a remote MCP server or REST API to edit, preview and render projects on a timeline that people can keep editing in the browser.  
+https://vidmoat.com/

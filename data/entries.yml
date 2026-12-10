@@ -2892,6 +2892,14 @@ entries:
   url: https://freellmapihub.com/
   tags:
   - tools
+- name: Vidmoat
+  category: tools
+  section: null
+  summary: Hosted AI video editor that LLM agents can drive through a remote MCP server or REST API to edit, preview and render projects on a timeline that people can keep editing in the browser.
+  url: https://vidmoat.com/
+  tags:
+  - tools
+  - mcp
 - name: obra/superpowers
   category: skills
   section: null
