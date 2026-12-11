@@ -961,6 +961,22 @@ entries:
   section: null
   tags:
   - closed-models
+  name: OpenAI GPT-6.2 Astra
+  summary: Released Nov 17, 2026. $8 input / $0.40 cached input / $40 output per 1M tokens, input and output 20% below GPT-6 Astra; OpenAI's frontier model for the hardest professional projects, with a 1,050,000-token context window; available in the API, ChatGPT Work and Codex; API model gpt-6.2-astra.
+  url: https://developers.openai.com/api/docs/models/gpt-6.2-astra
+  url_label: OpenAI
+- category: closed-models
+  section: null
+  tags:
+  - closed-models
+  name: OpenAI GPT-6.2 Sol
+  summary: Released Nov 17, 2026. $2 input / $0.10 cached input / $10 output per 1M tokens, unchanged from GPT-6.1 Sol; OpenAI's efficient, versatile model for everyday work, with a 1,050,000-token context window; available in the API, ChatGPT Work and Codex; API model gpt-6.2-sol.
+  url: https://developers.openai.com/api/docs/models/gpt-6.2-sol
+  url_label: OpenAI
+- category: closed-models
+  section: null
+  tags:
+  - closed-models
   name: OpenAI GPT-6 Cyber
   summary: "Released Nov 5, 2026. $20 input / $2 cached / $100 output per 1M tokens; cyber-specialized GPT-6 Astra variant for authorized vulnerability research; 48.5% on ExploitGym (vs GPT-5.6 Cyber 32.1%); rated Critical for cybersecurity; API model gpt-6-cyber, restricted to approved Daybreak Red customers."
   url: https://openai.com/index/introducing-gpt-6-cyber/
@@ -1385,6 +1401,14 @@ entries:
   section: null
   tags:
   - closed-models
+  name: Gemini 4 Neon
+  summary: Released Nov 18, 2026. $3 input / $0.15 cached input / $15 output per 1M tokens; frontier-level intelligence with fast task completion for software engineering, knowledge work and science; 1,048,576-token unified context; Gemini API, AI Studio, Antigravity and Gemini app; API model gemini-4-neon.
+  url: https://ai.google.dev/gemini-api/docs/models/gemini-4-neon
+  url_label: Google
+- category: closed-models
+  section: null
+  tags:
+  - closed-models
   name: Gemini 4 Hydrogen
   summary: Released Nov 12, 2026. $1.50 input / $7.50 output per 1M tokens, flat across the full 1M-token context; built for speed and efficiency in everyday coding and agentic workflows, with four thinking levels up to a new xhigh tier; default model for Antigravity managed agents; API model gemini-4-hydrogen.
   url: https://ai.google.dev/gemini-api/docs/models/gemini-4-hydrogen
@@ -1517,6 +1541,54 @@ entries:
   summary: Released Nov 16, 2026. $1.50 input / $4.50 output per 1M tokens; Alibaba's flagship Qwen4 model with native vision and video understanding and a 1M-token context; closed weights, available via QwenCloud and Alibaba Cloud Model Studio; API model qwen4-max.
   url: https://www.alibabagroup.com/en-US/document-2060139246777270272
   url_label: Alibaba
+- category: closed-models
+  section: null
+  tags:
+  - closed-models
+  name: GLM-5.4
+  summary: Released Dec 2, 2026 (API; on the Coding Plan since Nov 23). $1.40 input / $0.26 cached input / $4.40 output per 1M tokens, the same rates as GLM-5.3; Z.ai's flagship with its first Loop Transformer architecture and native vision; 1M-token context, up to 128K output; weights not yet released; API model glm-5.4.
+  url: https://docs.z.ai/guides/overview/pricing
+  url_label: Z.ai
+- category: closed-models
+  section: null
+  tags:
+  - closed-models
+  name: StepFun Step 5
+  summary: Released Dec 1, 2026. $1.00 input / $0.10 cached input / $2.70 output per 1M tokens; StepFun's flagship model for agentic work (600B total / 27B active sparse MoE), with text, image and video input, a 1M-token context, up to 64K output and five reasoning levels; weights not yet released; API model step-5.
+  url: https://platform.stepfun.ai/docs/en/guides/models/step-5
+  url_label: StepFun
+- category: closed-models
+  section: null
+  tags:
+  - closed-models
+  name: MiniMax M4
+  summary: Released Dec 3, 2026. $0.80 input / $0.05 cached input / $3.10 output per 1M tokens; MiniMax's flagship, a natively multimodal MoE with 2.74T total / 66B active parameters and a 1M-token context; weights to be released after safety evaluations; API model MiniMax-M4.
+  url: https://github.com/MiniMax-AI/MiniMax-M4
+  url_label: MiniMax
+- category: closed-models
+  section: null
+  tags:
+  - closed-models
+  name: MAI-Thinking-1
+  summary: Announced Jun 2, 2026 at Build; in public preview on Microsoft Foundry since Aug 12, 2026. $2.00 input / $0.20 cached input / $8.00 output per 1M tokens (Foundry Global); Microsoft AI's first in-house flagship reasoning model, a sparse MoE with ~1T total / 35B active parameters.
+  url: https://microsoft.ai/models/mai-thinking-1/
+  url_label: Microsoft
+- category: closed-models
+  section: null
+  tags:
+  - closed-models
+  name: MAI Code 2
+  summary: Released Nov 17, 2026 at Ignite, in GitHub Copilot from launch day. Copilot usage pricing: $0.50 input / $2.50 output per 1M tokens at a promotional rate until May 17, 2027 (then $1.00 / $5.00); Microsoft's from-scratch coding MoE (77B active / ~2.8T total), 73.2% on DeepSWE 1.1; 1M-token context in Copilot.
+  url: https://microsoft.ai/news/introducing-mai-code-2-and-mai-code-2-flash/
+  url_label: Microsoft
+- category: closed-models
+  section: null
+  tags:
+  - closed-models
+  name: MAI Code 2 Flash
+  summary: Released Nov 17, 2026 alongside MAI Code 2, in GitHub Copilot including the Free and Student plans. Copilot usage pricing: $0.05 input / $0.25 output per 1M tokens at a promotional rate until May 17, 2027 (then $0.10 / $0.50); lightweight 12B-active coding model for high-volume edits and fixes.
+  url: https://microsoft.ai/news/introducing-mai-code-2-and-mai-code-2-flash/
+  url_label: Microsoft
 - category: open-weight-models
   section: null
   tags:
@@ -1537,9 +1609,33 @@ entries:
   section: null
   tags:
   - open-weight-models
+  name: Qwen/Qwen4-35B-A3B
+  summary: Released Dec 3, 2026. 35B total / 3B active MoE (256 experts, 8 routed + 1 shared) with a vision encoder; first open-weight model on the Qwen4 architecture (hybrid linear and sparse attention, shared with Qwen4-Max), built for efficient long-horizon agentic work; native 1M context; Apache 2.0.
+  url: https://huggingface.co/Qwen/Qwen4-35B-A3B
+  url_label: Hugging Face
+- category: open-weight-models
+  section: null
+  tags:
+  - open-weight-models
   name: zai-org/GLM-5.3
   summary: ~320B total / 18B active MoE; first natively multimodal entry in the GLM-5 generation; ~1M context.
   url: https://huggingface.co/zai-org/GLM-5.3
+  url_label: Hugging Face
+- category: open-weight-models
+  section: null
+  tags:
+  - open-weight-models
+  name: Amazon-FMR/Ergo
+  summary: 1.1T total / 55B active MoE; Amazon's first open-weight frontier model, built for agentic coding and professional work; 1M context, 128K max output; weights in MXFP4, MXFP8 and BF16 under the Amazon Ergo Open-Weights License; also on Amazon Bedrock at $1 input / $3 output per 1M tokens.
+  url: https://huggingface.co/Amazon-FMR/Ergo
+  url_label: Hugging Face
+- category: open-weight-models
+  section: null
+  tags:
+  - open-weight-models
+  name: allenai/molmoweb2_27B
+  summary: Fully open family of multimodal web-browsing agents from Ai2 (4B, 9B, 27B; this entry is the 27B, fine-tuned from Qwen3.5-27B); weights, data, code and eval harness public under Apache 2.0; acts from screenshots via tool calls; 94.2% WebVoyager, 75.3% Online-Mind2Web; browsing-specialized, not a general coding model.
+  url: https://huggingface.co/allenai/molmoweb2_27B
   url_label: Hugging Face
 - category: open-weight-models
   section: null
@@ -2782,6 +2878,20 @@ entries:
   url: https://datacircle.dev
   tags:
   - tools
+- name: Kapitsa
+  category: tools
+  section: null
+  summary: Native C++ LLM inference engine for Apple silicon Macs (Metal kernels and the Neural Engine) that serves OpenAI- and Anthropic-compatible APIs and starts coding agents such as Claude Code, Codex and OpenCode on a local model.
+  url: https://github.com/nace-ai/kapitsa
+  tags:
+  - tools
+- name: Free LLM API Hub
+  category: tools
+  section: null
+  summary: Open dataset (MIT) of free tiers and trial credits for LLM APIs, each entry dated and sourced to the provider's docs, with a no-auth JSON API and an MCP server.
+  url: https://freellmapihub.com/
+  tags:
+  - tools
 - name: Desearch MCP
   category: tools
   section: null
@@ -2873,3 +2983,11 @@ entries:
   url: https://github.com/K-Dense-AI/scientific-agent-skills
   tags:
   - skills
+- name: voygr-tech/placecall
+  category: skills
+  section: null
+  summary: Agent skill and hosted MCP server that let a coding agent phone US businesses for bookings and quotes and get back the outcome and transcript.
+  url: https://github.com/voygr-tech/placecall
+  tags:
+  - skills
+  - mcp
