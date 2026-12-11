@@ -2892,6 +2892,13 @@ entries:
   url: https://freellmapihub.com/
   tags:
   - tools
+- name: Desearch MCP
+  category: tools
+  section: null
+  summary: MCP server that gives AI agents tools for web search and page extraction.
+  url: https://github.com/Desearch-ai/mcp-desearch
+  tags:
+  - tools
 - name: obra/superpowers
   category: skills
   section: null

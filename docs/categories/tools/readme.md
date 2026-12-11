@@ -40,3 +40,8 @@ https://github.com/nace-ai/kapitsa
 
 Open dataset (MIT) of free tiers and trial credits for LLM APIs, each entry dated and sourced to the provider's docs, with a no-auth JSON API and an MCP server.  
 https://freellmapihub.com/
+
+## Desearch MCP
+
+MCP server that gives AI agents tools for web search and page extraction.  
+https://github.com/Desearch-ai/mcp-desearch
