@@ -961,6 +961,14 @@ entries:
   section: null
   tags:
   - closed-models
+  name: OpenAI GPT-6.3 Astra
+  summary: Released Dec 11, 2026. $8.00 input / $0.40 cached input / $40.00 output per 1M tokens (unchanged from GPT-6.2 Astra); OpenAI's flagship, the first Astra to perceive motion and sound directly, with a persistent mode in Codex and the Responses API for day-long tasks; 1,050,000-token context; API model gpt-6.3-astra.
+  url: https://openai.com/index/introducing-gpt-6-3-astra/
+  url_label: OpenAI
+- category: closed-models
+  section: null
+  tags:
+  - closed-models
   name: OpenAI GPT-6.2 Astra
   summary: Released Nov 17, 2026. $8 input / $0.40 cached input / $40 output per 1M tokens, input and output 20% below GPT-6 Astra; OpenAI's frontier model for the hardest professional projects, with a 1,050,000-token context window; available in the API, ChatGPT Work and Codex; API model gpt-6.2-astra.
   url: https://developers.openai.com/api/docs/models/gpt-6.2-astra
