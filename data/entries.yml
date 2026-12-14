@@ -2361,6 +2361,14 @@ entries:
   section: null
   tags:
   - decision-models
+  name: JevAlt
+  summary: Three Apache-2.0 4B decision models for English, Turkish and German that answer Choice, Score and Noul questions with calibrated probabilities through the Jev API and run on a CPU in about 3 GB of RAM.
+  url: https://github.com/mertkayacs/jevalt
+  url_label: GitHub
+- category: decision-models
+  section: null
+  tags:
+  - decision-models
   name: Jev-style long tail
   summary: Hobbyist/open Jev-style models (JevK5, Julia-1, lev, Kev-4B, Rune, CLM, ...) - mostly unbenchmarked; curated in the awesome-jev-tools list.
   url: https://github.com/v-modal/awesome-jev-tools
