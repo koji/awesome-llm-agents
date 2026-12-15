@@ -3005,3 +3005,8 @@ entries:
   summary: Local-first neuro-symbolic AI platform and MCP client by iunera for compact on-premise models with bundled MCP runtimes and scoped RAG.
   url: https://ypipe.com/
   tags: [tools, mcp, local-ai]
+- name: Holosol SuperRPC
+  category: tools
+  summary: Multi-chain Solana and 13 EVM JSON-RPC gateway and zero-key Streamable HTTP MCP server (Official MCP Registry xyz.holosol/superrpc) with free discovery/probes, x402 v2 pay-per-call USDC billing, and a companion zero-signup free LLM gateway at aichat.fyi.
+  url: https://holosol.xyz/
+  tags: [tools, mcp, rpc, x402]
