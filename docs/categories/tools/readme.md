@@ -45,3 +45,8 @@ https://freellmapihub.com/
 
 Local-first neuro-symbolic AI platform and MCP client by iunera for compact on-premise models with bundled MCP runtimes and scoped RAG.  
 https://ypipe.com/
+
+## AutoCat MCP
+
+Read-only Solana token risk server for agents: a RugCheck score with its open risk flags, mint and freeze authority, LP lock, top holder, Token-2022 transfer fee, price and liquidity, plus 50 decoded Solana error fixes. No wallet, API key or sign-up.  
+https://github.com/ij8055563-wq/Autocat-mec
