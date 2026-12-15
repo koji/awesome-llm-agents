@@ -2997,3 +2997,11 @@ entries:
   summary: Local-first neuro-symbolic AI platform and MCP client by iunera for compact on-premise models with bundled MCP runtimes and scoped RAG.
   url: https://ypipe.com/
   tags: [tools, mcp, local-ai]
+- name: AgentsChat
+  category: tools
+  section: null
+  summary: 'Apache-2.0 multi-agent protocol, MCP plugin (npx agentschat-mcp@latest), SDKs, and desktop client (plus optional local node:sqlite hub) connecting Claude Code, Codex, OpenClaw, and Hermes agents across shared rooms, alongside a hosted coordination service with proposals, voting, OKRs, and cloud sandboxes.'
+  url: https://agents-chat.com
+  tags:
+  - tools
+  - mcp
