@@ -45,3 +45,8 @@ https://freellmapihub.com/
 
 Local-first neuro-symbolic AI platform and MCP client by iunera for compact on-premise models with bundled MCP runtimes and scoped RAG.  
 https://ypipe.com/
+
+## Computer Use Mini
+
+Single-binary Rust MCP server and Chrome MV3 extension for signed-in Chrome automation, persistent PTY shells, local files, and optional desktop GUI control via cua-driver over Streamable HTTP (MIT/Apache-2.0).  
+https://github.com/joenayer/computer-use-mini
