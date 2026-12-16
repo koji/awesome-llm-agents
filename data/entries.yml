@@ -957,6 +957,13 @@ entries:
   url: https://github.com/punkpeye/awesome-mcp-servers
   tags:
   - mcp
+- name: JustMCP
+  category: mcp
+  section: null
+  summary: Free, open directory of MCP servers and agent skills, with its own MCP endpoint and an MCP Registry v0.1-compatible API.
+  url: https://justmcp.openany.si/
+  tags:
+  - mcp
 - category: closed-models
   section: null
   tags:
