@@ -68,3 +68,8 @@ https://github.com/K-Dense-AI/scientific-agent-skills
 
 Agent skill and hosted MCP server that let a coding agent phone US businesses for bookings and quotes and get back the outcome and transcript.  
 https://github.com/voygr-tech/placecall
+
+## ztxtech/aion
+
+Time-series research harness with a standalone forecast-audit agent skill for checking forecast coverage, shared evaluation samples, and paired errors.  
+https://github.com/ztxtech/aion
