@@ -45,3 +45,8 @@ https://freellmapihub.com/
 
 Local-first neuro-symbolic AI platform and MCP client by iunera for compact on-premise models with bundled MCP runtimes and scoped RAG.  
 https://ypipe.com/
+
+## Magic Hour
+
+Browser-based AI video, image, and audio creation platform with a hosted Streamable HTTP MCP server (OAuth 2.1 or API key) and REST API/SDKs for agent workflows.  
+https://magichour.ai/mcp
