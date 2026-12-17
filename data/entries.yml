@@ -502,6 +502,13 @@ entries:
   url: https://github.com/dory111111/babyagi-streamlit
   tags:
   - applications
+- name: Ruvo
+  category: applications
+  section: null
+  summary: Local AI agents for Windows and Linux on llama.cpp or Ollama that write and run code, browse in a real browser and work with files, and ask before destructive commands, sending, paying or booking.
+  url: https://github.com/nri99/ruvo
+  tags:
+  - applications
 - name: BingGPT
   category: desktop-applications
   section: null
