@@ -142,6 +142,22 @@ categories:
     - Key Features/Notes
     - Source
     name_bold: true
+- slug: inference-engines
+  title: Local LLM Inference Engines
+  layout: table
+  description: Engines and runtimes for running LLMs locally and self-hosted, from llama.cpp and Ollama to Apple Silicon MLX engines and production GPU serving.
+  sections:
+  - fields:
+    - name
+    - summary
+    - extra.os
+    - source
+    headers:
+    - Name
+    - Key Features/Notes
+    - Supported OS
+    - Source
+    name_bold: true
 - slug: openclaw
   title: OpenClaw
   layout: table
@@ -945,9 +961,57 @@ entries:
   section: null
   tags:
   - closed-models
+  name: OpenAI GPT-6.3 Astra
+  summary: Released Dec 11, 2026. $8.00 input / $0.40 cached input / $40.00 output per 1M tokens (unchanged from GPT-6.2 Astra); OpenAI's flagship, the first Astra to perceive motion and sound directly, with a persistent mode in Codex and the Responses API for day-long tasks; 1,050,000-token context; API model gpt-6.3-astra.
+  url: https://openai.com/index/introducing-gpt-6-3-astra/
+  url_label: OpenAI
+- category: closed-models
+  section: null
+  tags:
+  - closed-models
+  name: OpenAI GPT-6.2 Astra
+  summary: Released Nov 17, 2026. $8 input / $0.40 cached input / $40 output per 1M tokens, input and output 20% below GPT-6 Astra; OpenAI's frontier model for the hardest professional projects, with a 1,050,000-token context window; available in the API, ChatGPT Work and Codex; API model gpt-6.2-astra.
+  url: https://developers.openai.com/api/docs/models/gpt-6.2-astra
+  url_label: OpenAI
+- category: closed-models
+  section: null
+  tags:
+  - closed-models
+  name: OpenAI GPT-6.2 Sol
+  summary: Released Nov 17, 2026. $2 input / $0.10 cached input / $10 output per 1M tokens, unchanged from GPT-6.1 Sol; OpenAI's efficient, versatile model for everyday work, with a 1,050,000-token context window; available in the API, ChatGPT Work and Codex; API model gpt-6.2-sol.
+  url: https://developers.openai.com/api/docs/models/gpt-6.2-sol
+  url_label: OpenAI
+- category: closed-models
+  section: null
+  tags:
+  - closed-models
+  name: OpenAI GPT-6 Cyber
+  summary: "Released Nov 5, 2026. $20 input / $2 cached / $100 output per 1M tokens; cyber-specialized GPT-6 Astra variant for authorized vulnerability research; 48.5% on ExploitGym (vs GPT-5.6 Cyber 32.1%); rated Critical for cybersecurity; API model gpt-6-cyber, restricted to approved Daybreak Red customers."
+  url: https://openai.com/index/introducing-gpt-6-cyber/
+  url_label: OpenAI
+- category: closed-models
+  section: null
+  tags:
+  - closed-models
+  name: OpenAI GPT-6 Rosalind
+  summary: "Released Oct 30, 2026. $15 input / $1.50 cached input / $75 output per 1M tokens; same weights as GPT-6 Astra, specialized for multistep life sciences research with scientific tool use; API model gpt-6-rosalind, restricted to organizations approved for Rosalind Research through the trusted-access program."
+  url: https://openai.com/index/introducing-gpt-rosalind/
+  url_label: OpenAI
+- category: closed-models
+  section: null
+  tags:
+  - closed-models
   name: OpenAI GPT-6.1 Sol
   summary: Released at DevDay, Sep 29, 2026. $2 input / $10 output per 1M tokens; 99.7% on ExploitBench (max effort).
   url: https://openai.com/index/gpt-6-1-sol/
+  url_label: OpenAI
+- category: closed-models
+  section: null
+  tags:
+  - closed-models
+  name: OpenAI GPT-6.1 Terra
+  summary: "Released Oct 29, 2026. $1 input / $0.05 cached input / $5 output per 1M tokens (50% below GPT-5.6 Terra and GPT-6.1 Sol); fast/efficient tier with detailed visual reasoning and precise computer use; Terminal-Bench 4.0 50.3% at max effort (vs GPT-5.6 Terra 21.5%); API model gpt-6.1-terra, also in ChatGPT Work and Codex."
+  url: https://openai.com/index/introducing-gpt-6-1-terra/
   url_label: OpenAI
 - category: closed-models
   section: null
@@ -1153,8 +1217,24 @@ entries:
   section: null
   tags:
   - closed-models
+  name: Claude Mythos 5.2
+  summary: "Released Nov 9, 2026. Same underlying model as Fable 5.2; $8 input / $40 output per 1M tokens; 89.6% on CVE Rediscovery; restricted to vetted organizations via the Cyber and Life Sciences Verification Programs."
+  url: https://www.anthropic.com/claude-fable-and-mythos-5-2
+  url_label: Anthropic
+- category: closed-models
+  section: null
+  tags:
+  - closed-models
+  name: Claude Fable 5.2
+  summary: "Released Nov 9, 2026. $8 input / $40 output per 1M tokens (down from $10/$50 for Fable 5.1); outputs up to 30% faster than Fable 5.1; improvements in coding, reasoning and vision; API model claude-fable-5-2."
+  url: https://www.anthropic.com/claude-fable-and-mythos-5-2
+  url_label: Anthropic
+- category: closed-models
+  section: null
+  tags:
+  - closed-models
   name: Claude Haiku 5.5
-  summary: Released Oct 7, 2026. Cheapest and fastest Claude to date: $0.10 input / $0.50 output per 1M tokens for prompts up to 100k (~75% cheaper than Haiku 4.5); first Haiku-class model with adjustable effort; 1M context window.
+  summary: Released Oct 7, 2026. Cheapest and fastest Claude to date $0.10 input / $0.50 output per 1M tokens for prompts up to 100k (~75% cheaper than Haiku 4.5); first Haiku-class model with adjustable effort; 1M context window.
   url: https://www.anthropic.com/claude-haiku-5-5
   url_label: Anthropic
 - category: closed-models
@@ -1329,6 +1409,38 @@ entries:
   section: null
   tags:
   - closed-models
+  name: Gemini 4 Neon
+  summary: Released Nov 18, 2026. $3 input / $0.15 cached input / $15 output per 1M tokens; frontier-level intelligence with fast task completion for software engineering, knowledge work and science; 1,048,576-token unified context; Gemini API, AI Studio, Antigravity and Gemini app; API model gemini-4-neon.
+  url: https://ai.google.dev/gemini-api/docs/models/gemini-4-neon
+  url_label: Google
+- category: closed-models
+  section: null
+  tags:
+  - closed-models
+  name: Gemini 4 Hydrogen
+  summary: Released Nov 12, 2026. $1.50 input / $7.50 output per 1M tokens, flat across the full 1M-token context; built for speed and efficiency in everyday coding and agentic workflows, with four thinking levels up to a new xhigh tier; default model for Antigravity managed agents; API model gemini-4-hydrogen.
+  url: https://ai.google.dev/gemini-api/docs/models/gemini-4-hydrogen
+  url_label: Google
+- category: closed-models
+  section: null
+  tags:
+  - closed-models
+  name: Gemini 4 Carbon
+  summary: "Released Nov 10, 2026 (announced Oct 28 for Fairwind defenders). Google's strongest model; introductory $2 input / $10 output per 1M tokens through Nov 30, 2026, then $4/$20; 1,048,576-token unified context; #1 on Artificial Analysis Intelligence Index v5.0 (59); API model gemini-4-carbon."
+  url: https://ai.google.dev/gemini-api/docs/models/gemini-4-carbon
+  url_label: Google
+- category: closed-models
+  section: null
+  tags:
+  - closed-models
+  name: Gemini 4 Argon
+  summary: "Released Oct 13, 2026. Introductory $2 input / $10 output per 1M tokens through Nov 30, 2026, then $4/$20; 1,048,576-token unified context with long decode up to 1M output tokens; #1 on the Vals Index; API model gemini-4-argon."
+  url: https://ai.google.dev/gemini-api/docs/models/gemini-4-argon
+  url_label: Google
+- category: closed-models
+  section: null
+  tags:
+  - closed-models
   name: Gemini 3.1 Pro
   summary: ''
   url: https://ai.google.dev/gemini-api/docs/models/gemini-3.1-pro-preview
@@ -1429,6 +1541,62 @@ entries:
   summary: ''
   url: https://ai.google.dev/gemini-api/docs/models/gemini#gemini-1.0-pro
   url_label: Google
+- category: closed-models
+  section: null
+  tags:
+  - closed-models
+  name: Qwen4-Max
+  summary: Released Nov 16, 2026. $1.50 input / $4.50 output per 1M tokens; Alibaba's flagship Qwen4 model with native vision and video understanding and a 1M-token context; closed weights, available via QwenCloud and Alibaba Cloud Model Studio; API model qwen4-max.
+  url: https://www.alibabagroup.com/en-US/document-2060139246777270272
+  url_label: Alibaba
+- category: closed-models
+  section: null
+  tags:
+  - closed-models
+  name: GLM-5.4
+  summary: Released Dec 2, 2026 (API; on the Coding Plan since Nov 23). $1.40 input / $0.26 cached input / $4.40 output per 1M tokens, the same rates as GLM-5.3; Z.ai's flagship with its first Loop Transformer architecture and native vision; 1M-token context, up to 128K output; weights not yet released; API model glm-5.4.
+  url: https://docs.z.ai/guides/overview/pricing
+  url_label: Z.ai
+- category: closed-models
+  section: null
+  tags:
+  - closed-models
+  name: StepFun Step 5
+  summary: Released Dec 1, 2026. $1.00 input / $0.10 cached input / $2.70 output per 1M tokens; StepFun's flagship model for agentic work (600B total / 27B active sparse MoE), with text, image and video input, a 1M-token context, up to 64K output and five reasoning levels; weights not yet released; API model step-5.
+  url: https://platform.stepfun.ai/docs/en/guides/models/step-5
+  url_label: StepFun
+- category: closed-models
+  section: null
+  tags:
+  - closed-models
+  name: MiniMax M4
+  summary: Released Dec 3, 2026. $0.80 input / $0.05 cached input / $3.10 output per 1M tokens; MiniMax's flagship, a natively multimodal MoE with 2.74T total / 66B active parameters and a 1M-token context; weights to be released after safety evaluations; API model MiniMax-M4.
+  url: https://github.com/MiniMax-AI/MiniMax-M4
+  url_label: MiniMax
+- category: closed-models
+  section: null
+  tags:
+  - closed-models
+  name: MAI-Thinking-1
+  summary: Announced Jun 2, 2026 at Build; in public preview on Microsoft Foundry since Aug 12, 2026. $2.00 input / $0.20 cached input / $8.00 output per 1M tokens (Foundry Global); Microsoft AI's first in-house flagship reasoning model, a sparse MoE with ~1T total / 35B active parameters.
+  url: https://microsoft.ai/models/mai-thinking-1/
+  url_label: Microsoft
+- category: closed-models
+  section: null
+  tags:
+  - closed-models
+  name: MAI Code 2
+  summary: Released Nov 17, 2026 at Ignite, in GitHub Copilot from launch day. Copilot usage pricing: $0.50 input / $2.50 output per 1M tokens at a promotional rate until May 17, 2027 (then $1.00 / $5.00); Microsoft's from-scratch coding MoE (77B active / ~2.8T total), 73.2% on DeepSWE 1.1; 1M-token context in Copilot.
+  url: https://microsoft.ai/news/introducing-mai-code-2-and-mai-code-2-flash/
+  url_label: Microsoft
+- category: closed-models
+  section: null
+  tags:
+  - closed-models
+  name: MAI Code 2 Flash
+  summary: Released Nov 17, 2026 alongside MAI Code 2, in GitHub Copilot including the Free and Student plans. Copilot usage pricing: $0.05 input / $0.25 output per 1M tokens at a promotional rate until May 17, 2027 (then $0.10 / $0.50); lightweight 12B-active coding model for high-volume edits and fixes.
+  url: https://microsoft.ai/news/introducing-mai-code-2-and-mai-code-2-flash/
+  url_label: Microsoft
 - category: open-weight-models
   section: null
   tags:
@@ -1449,9 +1617,33 @@ entries:
   section: null
   tags:
   - open-weight-models
+  name: Qwen/Qwen4-35B-A3B
+  summary: Released Dec 3, 2026. 35B total / 3B active MoE (256 experts, 8 routed + 1 shared) with a vision encoder; first open-weight model on the Qwen4 architecture (hybrid linear and sparse attention, shared with Qwen4-Max), built for efficient long-horizon agentic work; native 1M context; Apache 2.0.
+  url: https://huggingface.co/Qwen/Qwen4-35B-A3B
+  url_label: Hugging Face
+- category: open-weight-models
+  section: null
+  tags:
+  - open-weight-models
   name: zai-org/GLM-5.3
   summary: ~320B total / 18B active MoE; first natively multimodal entry in the GLM-5 generation; ~1M context.
   url: https://huggingface.co/zai-org/GLM-5.3
+  url_label: Hugging Face
+- category: open-weight-models
+  section: null
+  tags:
+  - open-weight-models
+  name: Amazon-FMR/Ergo
+  summary: 1.1T total / 55B active MoE; Amazon's first open-weight frontier model, built for agentic coding and professional work; 1M context, 128K max output; weights in MXFP4, MXFP8 and BF16 under the Amazon Ergo Open-Weights License; also on Amazon Bedrock at $1 input / $3 output per 1M tokens.
+  url: https://huggingface.co/Amazon-FMR/Ergo
+  url_label: Hugging Face
+- category: open-weight-models
+  section: null
+  tags:
+  - open-weight-models
+  name: allenai/molmoweb2_27B
+  summary: Fully open family of multimodal web-browsing agents from Ai2 (4B, 9B, 27B; this entry is the 27B, fine-tuned from Qwen3.5-27B); weights, data, code and eval harness public under Apache 2.0; acts from screenshots via tool calls; 94.2% WebVoyager, 75.3% Online-Mind2Web; browsing-specialized, not a general coding model.
+  url: https://huggingface.co/allenai/molmoweb2_27B
   url_label: Hugging Face
 - category: open-weight-models
   section: null
@@ -2018,7 +2210,7 @@ entries:
   tags:
   - decision-models
   name: TypeSafe AI Jev
-  summary: Reference decision model (launched Sep 15, 2026): typed Choice/Score/Noul questions over state data with single-pass non-autoregressive scoring; $0.042/1M input, output free; 64k context; hosted only.
+  summary: Reference decision model (launched Sep 15, 2026) typed Choice/Score/Noul questions over state data with single-pass non-autoregressive scoring; $0.042/1M input, output free; 64k context; hosted only.
   url: https://www.sanity.io/glossary/jev-typesafe-ai-model
   url_label: Sanity
 - category: decision-models
@@ -2026,7 +2218,7 @@ entries:
   tags:
   - decision-models
   name: OpenAI Decisions API
-  summary: Public beta since Oct 6, 2026 on gpt-6-luna: returns predicate/choice/score/refusal; text + base64-inline image; ~10x faster than Responses API (vendor claim); $0.10/1M input, output free; ZDR/HIPAA.
+  summary: Public beta since Oct 6, 2026 on gpt-6-luna returns predicate/choice/score/refusal; text + base64-inline image; ~10x faster than Responses API (vendor claim); $0.10/1M input, output free; ZDR/HIPAA.
   url: https://cellcog.ai/blog/openai-decisions-api/
   url_label: CellCog
 - category: decision-models
@@ -2034,7 +2226,7 @@ entries:
   tags:
   - decision-models
   name: Microsoft Decision-1
-  summary: Foundry preview: Yes/No, choice, rating, and agent-action rubric scoring; single pass, 32k context; Qwen3.5-9B base, open weights; $0.042/1M input, output free.
+  summary: Foundry preview Yes/No, choice, rating, and agent-action rubric scoring; single pass, 32k context; Qwen3.5-9B base, open weights; $0.042/1M input, output free.
   url: https://www.theregister.com/ai-and-ml/2026/10/10/microsoft-leans-on-open-weight-model-from-chinese-ai-lab-to-challenge-jev/5302473
   url_label: The Register
 - category: decision-models
@@ -2050,7 +2242,7 @@ entries:
   tags:
   - decision-models
   name: Perplexity pplx-decider-v1-27b
-  summary: Apache 2.0, 27B (Qwen3.8-27B-based): Yes/No, multi-choice, ordered score; 262k context; API + Hugging Face; $0.04/1M input, output free.
+  summary: Apache 2.0, 27B (Qwen3.8-27B-based) Yes/No, multi-choice, ordered score; 262k context; API + Hugging Face; $0.04/1M input, output free.
   url: https://aiweekly.co/alerts/perplexity-open-sources-27b-decider-edges-jev-on-11-test-panel
   url_label: AI Weekly
 - category: decision-models
@@ -2058,7 +2250,7 @@ entries:
   tags:
   - decision-models
   name: AWS Strands Decider 2B
-  summary: Apache 2.0, ~2B (Qwen3.5-2B with LM head replaced by pointer head): checkpoint-style agent decisions, no text generation; training data published; free/self-hosted.
+  summary: Apache 2.0, ~2B (Qwen3.5-2B with LM head replaced by pointer head) checkpoint-style agent decisions, no text generation; training data published; free/self-hosted.
   url: https://randomchaos.us/articles/strands-built-a-2b-model-that-never-writes-text/
   url_label: Random Chaos
 - category: decision-models
@@ -2066,7 +2258,7 @@ entries:
   tags:
   - decision-models
   name: Fastino GLiDE
-  summary: Hosted API with adaptive reasoning: fast first pass, extra reasoning only when uncertain, folded into final probabilities; 40k context; pricing not published.
+  summary: Hosted API with adaptive reasoning fast first pass, extra reasoning only when uncertain, folded into final probabilities; 40k context; pricing not published.
   url: https://www.marktechpost.com/2026/10/02/decision-ai-models-explained-typesafe-jev-vs-fastino-glide-gliner2-5-decide-and-open-source-competitors/
   url_label: MarkTechPost
 - category: decision-models
@@ -2074,7 +2266,7 @@ entries:
   tags:
   - decision-models
   name: Levanto Sage
-  summary: Hosted API: Yes/No, Choice, Scale, Sort, Tags; returns null for human escalation when uncertain; reasoning off/auto/on (~100-450ms with off); decision-unit plans.
+  summary: Hosted API Yes/No, Choice, Scale, Sort, Tags; returns null for human escalation when uncertain; reasoning off/auto/on (~100-450ms with off); decision-unit plans.
   url: https://levanto.ai
   url_label: Levanto
 - category: decision-models
@@ -2090,7 +2282,7 @@ entries:
   tags:
   - decision-models
   name: Nace AI Drex 1.5
-  summary: 8.95B open weights (Open RAIL-M): Choice/Score/Noul; Kev runtime, llama.cpp/Ollama fork, OpenRouter, Nace Console; $0.04/1M input, output free (DeepInfra).
+  summary: 8.95B open weights (Open RAIL-M) Choice/Score/Noul; Kev runtime, llama.cpp/Ollama fork, OpenRouter, Nace Console; $0.04/1M input, output free (DeepInfra).
   url: https://www.marktechpost.com/2026/10/09/nace-ai-open-sources-drex-1-5-a-9b-decision-model-that-scores-options-not-text/
   url_label: MarkTechPost
 - category: decision-models
@@ -2098,7 +2290,7 @@ entries:
   tags:
   - decision-models
   name: Laya
-  summary: Apache 2.0, 421M/322M (ModernBERT + decision head): pip, MLX, Jev-compatible server, llama.cpp, Ollama-style runtime, C API; ~13ms on Apple Silicon (model-card measured).
+  summary: Apache 2.0, 421M/322M (ModernBERT + decision head) pip, MLX, Jev-compatible server, llama.cpp, Ollama-style runtime, C API; ~13ms on Apple Silicon (model-card measured).
   url: https://github.com/vishalmysore/layamoe/blob/HEAD/docs/laya-vs-jev-laya-deep-dive.md
   url_label: GitHub
 - category: decision-models
@@ -2106,7 +2298,7 @@ entries:
   tags:
   - decision-models
   name: Fastino GLiNER2.5-Decide
-  summary: Apache 2.0, 340M (DeBERTa-v3-large): constrained decoder preserves declared cross-question constraints; also returns spans/relations; CPU and air-gapped friendly.
+  summary: Apache 2.0, 340M (DeBERTa-v3-large) constrained decoder preserves declared cross-question constraints; also returns spans/relations; CPU and air-gapped friendly.
   url: https://www.marktechpost.com/2026/09/24/fastino-releases-gliner2-5-decide-a-340m-open-weight-decision-model-that-runs-on-cpu/
   url_label: MarkTechPost
 - category: decision-models
@@ -2114,7 +2306,7 @@ entries:
   tags:
   - decision-models
   name: H2O AI H2O-Lightning-4B
-  summary: Apache 2.0, 4B (Qwen3.5-4B, ~9.1GB): text+image choice/yes-no/score in one forward pass plus one output token; 29ms median (H2O-measured).
+  summary: Apache 2.0, 4B (Qwen3.5-4B, ~9.1GB) text+image choice/yes-no/score in one forward pass plus one output token; 29ms median (H2O-measured).
   url: https://www.tipranks.com/news/private-companies/h2o-ai-highlights-benchmark-results-for-open-weight-lightning-4b-model
   url_label: TipRanks
 - category: decision-models
@@ -2138,7 +2330,7 @@ entries:
   tags:
   - decision-models
   name: kev-0.5b / OpenJev
-  summary: Small indie reproductions: kev-0.5b (Qwen2.5-0.5B + LoRA/readout head, ~160ms for 6 questions on Apple M5); OpenJev reads Qwen3.5-4B option logits (0.845 vs Jev 0.883 balanced accuracy, author eval).
+  summary: Small indie reproductions kev-0.5b (Qwen2.5-0.5B + LoRA/readout head, ~160ms for 6 questions on Apple M5); OpenJev reads Qwen3.5-4B option logits (0.845 vs Jev 0.883 balanced accuracy, author eval).
   url: https://www.marktechpost.com/2026/10/09/microsoft-ai-releases-microsoft-decision-1-a-qwen3-5-9b-decision-scoring-model/
   url_label: MarkTechPost
 - category: decision-models
@@ -2146,8 +2338,32 @@ entries:
   tags:
   - decision-models
   name: MIMIR
-  summary: Open decision model: 7 decision types, abstains when it cannot support an answer; CPU/CUDA local torch engine, HTTP, MCP, and 8 agent-SDK adapters.
+  summary: Open decision model 7 decision types, abstains when it cannot support an answer; CPU/CUDA local torch engine, HTTP, MCP, and 8 agent-SDK adapters.
   url: https://github.com/abderahmane-ai/mimir
+  url_label: GitHub
+- category: decision-models
+  section: null
+  tags:
+  - decision-models
+  name: DecisionNode / DecisionNode Flash
+  summary: "Hosted System One models by Bynn Intelligence (POST /v1/decide): text/JSON/images (up to 16, video as frames) in, typed choice/score/truth/number/point/box with calibrated confidence in one pass, no text generation, deterministic; 64k context; Flash p50 5ms, $0.035/1M input; full model p50 9ms, $0.042/1M input, output free; vendor benchmark (preliminary, Oct 2026, 15 suites) 0.817 mean vs Jev 0.803, Flash 0.783."
+  url: https://decisionnode.com/#model
+  url_label: DecisionNode
+- category: decision-models
+  section: null
+  tags:
+  - decision-models
+  name: DecisionNode Edge / Edge Mini
+  summary: Open-weight DecisionNode for own hardware Edge 2.2B, Edge Mini 0.85B (CPU/constrained devices); same request shape and choice/score/truth/number/point/box types over text + images, offline on GPU/Mac/CPU/embedded; AGPL-3.0 via Hugging Face, commercial licence for closed products.
+  url: https://decisionnode.com/#model
+  url_label: DecisionNode
+- category: decision-models
+  section: null
+  tags:
+  - decision-models
+  name: JevAlt
+  summary: Three Apache-2.0 4B decision models for English, Turkish and German that answer Choice, Score and Noul questions with calibrated probabilities through the Jev API and run on a CPU in about 3 GB of RAM.
+  url: https://github.com/mertkayacs/jevalt
   url_label: GitHub
 - category: decision-models
   section: null
@@ -2157,6 +2373,206 @@ entries:
   summary: Hobbyist/open Jev-style models (JevK5, Julia-1, lev, Kev-4B, Rune, CLM, ...) - mostly unbenchmarked; curated in the awesome-jev-tools list.
   url: https://github.com/v-modal/awesome-jev-tools
   url_label: GitHub
+- name: llama.cpp
+  category: inference-engines
+  section: null
+  summary: The foundational C/C++ inference engine for consumer hardware; defines the GGUF format and underpins Ollama, LM Studio, KoboldCpp and GPT4All, with CPU or GPU inference.
+  url: https://github.com/ggml-org/llama.cpp
+  url_label: GitHub
+  extra:
+    os: macOS, Windows, Linux, Android, iOS, WebAssembly
+  tags:
+  - inference-engines
+- name: Ollama
+  category: inference-engines
+  section: null
+  summary: One-command local LLM runner with a built-in model registry (GGUF) and OpenAI- and Anthropic-compatible APIs on localhost; the developer default for quick local testing.
+  url: https://ollama.com/
+  url_label: Ollama
+  extra:
+    os: macOS, Windows, Linux
+  tags:
+  - inference-engines
+- name: LM Studio
+  category: inference-engines
+  section: null
+  summary: Desktop app for browsing, downloading and chatting with local models (GGUF and MLX backends), with an OpenAI-compatible local server and a headless llmster daemon; closed-source, free for personal use.
+  url: https://lmstudio.ai/
+  url_label: LM Studio
+  extra:
+    os: macOS, Windows, Linux
+  tags:
+  - inference-engines
+- name: vLLM
+  category: inference-engines
+  section: null
+  summary: High-throughput production serving engine PagedAttention, continuous batching and speculative decoding; wide format support (safetensors, AWQ, GPTQ, FP8); OpenAI-compatible API.
+  url: https://github.com/vllm-project/vllm
+  url_label: GitHub
+  extra:
+    os: Linux (GPU)
+  tags:
+  - inference-engines
+- name: SGLang
+  category: inference-engines
+  section: null
+  summary: High-performance serving framework for LLMs and multimodal models RadixAttention prefix caching, continuous batching and structured outputs; runs from a single GPU to large distributed clusters; OpenAI-compatible API.
+  url: https://github.com/sgl-project/sglang
+  url_label: GitHub
+  extra:
+    os: Linux (Apple Silicon supported)
+  tags:
+  - inference-engines
+- name: TensorRT-LLM
+  category: inference-engines
+  section: null
+  summary: NVIDIA's inference library for maximum performance on NVIDIA GPUs optimized kernels, in-flight batching, FP8 and NVFP4 quantization; OpenAI-compatible trtllm-serve server.
+  url: https://github.com/NVIDIA/TensorRT-LLM
+  url_label: GitHub
+  extra:
+    os: Linux
+  tags:
+  - inference-engines
+- name: MLX
+  category: inference-engines
+  section: null
+  summary: Apple's open-source ML framework built on unified memory with no CPU-GPU copying; the mlx-lm package adds LLM inference, an OpenAI-compatible server, quantization and LoRA fine-tuning; Python and Swift APIs.
+  url: https://github.com/ml-explore/mlx
+  url_label: GitHub
+  extra:
+    os: macOS (Apple Silicon)
+  tags:
+  - inference-engines
+- name: Splash
+  category: inference-engines
+  section: null
+  summary: Apple Silicon engine built around per-model DFlash 2 speculative decoding and specialized Metal kernels; automatic prefix reuse and request batching, vision and tool calling; OpenAI and Anthropic APIs aimed at coding agents; GGUF and MLX models; Apache-2.0.
+  url: https://github.com/incoai/splash
+  url_label: GitHub
+  extra:
+    os: macOS 26.4+ (Apple Silicon, M3+)
+  tags:
+  - inference-engines
+- name: vMLX
+  category: inference-engines
+  section: null
+  summary: Apple Silicon engine (MIT) full-precision paged KV cache that spills to SSD so prefixes survive restarts, continuous batching, speculative decoding and a built-in GGUF-to-MLX converter; OpenAI, Anthropic and Ollama APIs; no account, no telemetry.
+  url: https://vmlx.net/
+  url_label: vMLX
+  extra:
+    os: macOS 14+ (Apple Silicon)
+  tags:
+  - inference-engines
+- name: oMLX
+  category: inference-engines
+  section: null
+  summary: MLX server with a paged SSD KV cache that restores prefixes across requests and restarts, continuous batching, multi-model serving (LLM, VLM, embedding, reranker) and a menu-bar app; OpenAI and Anthropic APIs; Apache-2.0.
+  url: https://omlx.ai/
+  url_label: oMLX
+  extra:
+    os: macOS 15+ (Apple Silicon)
+  tags:
+  - inference-engines
+- name: macMLX
+  category: inference-engines
+  section: null
+  summary: Native engine whose inference core is Swift and in-process, with no Python anywhere SwiftUI app, CLI and OpenAI/Anthropic/Ollama APIs on one engine; continuous batching, prompt caching and VLM support; Apache-2.0.
+  url: https://macmlx.app/
+  url_label: macMLX
+  extra:
+    os: macOS 14+ (Apple Silicon)
+  tags:
+  - inference-engines
+- name: Strata
+  category: inference-engines
+  section: null
+  summary: Inference engine tuned for very large MoE models on consumer hardware, streaming what does not fit in memory from SSD; one-click install with desktop and terminal apps; OpenAI and Anthropic APIs on localhost; MIT.
+  url: https://github.com/Niko1221/Strata
+  url_label: GitHub
+  extra:
+    os: Windows, Linux, macOS
+  tags:
+  - inference-engines
+- name: Exo
+  category: inference-engines
+  section: null
+  summary: Distributed inference that pools multiple devices peer-to-peer into a single cluster, so models too large for one machine (e.g. 671B MoE) run across their combined memory; alpha.
+  url: https://github.com/exo-explore/exo
+  url_label: GitHub
+  extra:
+    os: macOS, Linux, iOS
+  tags:
+  - inference-engines
+- name: LocalAI
+  category: inference-engines
+  section: null
+  summary: Drop-in OpenAI and Anthropic API replacement that runs models locally across multiple backends (llama.cpp, vLLM, MLX and more); text, image, audio, video and embeddings; no GPU required.
+  url: https://github.com/mudler/LocalAI
+  url_label: GitHub
+  extra:
+    os: Linux, macOS, Windows
+  tags:
+  - inference-engines
+- name: Jan
+  category: inference-engines
+  section: null
+  summary: Privacy-first open-source desktop app (AGPL-3.0) that runs GGUF and MLX models fully offline, with hybrid local + cloud model switching and MCP support.
+  url: https://github.com/janhq/jan
+  url_label: GitHub
+  extra:
+    os: macOS, Windows, Linux
+  tags:
+  - inference-engines
+- name: KoboldCpp
+  category: inference-engines
+  section: null
+  summary: Single-executable llama.cpp fork with a built-in web UI zero-install GGUF inference with KoboldAI, OpenAI and Ollama compatible APIs; popular for creative writing and roleplay.
+  url: https://github.com/LostRuins/koboldcpp
+  url_label: GitHub
+  extra:
+    os: Windows, Linux, macOS, Android
+  tags:
+  - inference-engines
+- name: GPT4All
+  category: inference-engines
+  section: null
+  summary: Desktop app by Nomic AI for running GGUF models privately on consumer hardware, with built-in LocalDocs for chatting with your own documents (local RAG).
+  url: https://github.com/nomic-ai/gpt4all
+  url_label: GitHub
+  extra:
+    os: macOS, Windows, Linux
+  tags:
+  - inference-engines
+- name: MLC-LLM
+  category: inference-engines
+  section: null
+  summary: Machine-learning compilation engine that deploys LLMs natively from a single model definition; built on Apache TVM.
+  url: https://github.com/mlc-ai/mlc-llm
+  url_label: GitHub
+  extra:
+    os: Windows, Linux, macOS, iOS, Android, Web
+  tags:
+  - inference-engines
+- name: mistral.rs
+  category: inference-engines
+  section: null
+  summary: Rust inference engine fast CPU and GPU inference with in-situ quantization, paged attention and multi-GPU support; runs GGUF, GGML and Hugging Face models behind an OpenAI-compatible server.
+  url: https://github.com/EricLBuehler/mistral.rs
+  url_label: GitHub
+  extra:
+    os: Linux, macOS, Windows
+  tags:
+  - inference-engines
+- name: TensorFold
+  category: inference-engines
+  section: null
+  summary: TensorFold serves language models from a Zig binary on Apple Silicon and NVIDIA GPUs. The engine reads checkpoints, tokenizes requests and runs Metal or CUDA kernels directly. Serving needs no Python or MLX installation.
+  url: https://github.com/ashhart/TensorFold
+  url_label: GitHub
+  extra:
+    os: Linux, macOS, Windows
+  tags:
+  - inference-engines
 - category: openclaw
   section: null
   tags: []
@@ -2356,13 +2772,6 @@ entries:
   url: https://github.com/Muennighoff/sgpt
   tags:
   - other-resources
-- name: GPT4All
-  category: other-resources
-  section: null
-  summary: Demo, data and code to train an assistant-style large language model with ~800k GPT-3.5-Turbo Generations based on LLaMa
-  url: https://github.com/nomic-ai/gpt4all
-  tags:
-  - other-resources
 - name: FastChat
   category: other-resources
   section: null
@@ -2457,13 +2866,6 @@ entries:
   url: https://github.com/ItzCrazyKns/Perplexica
   tags:
   - tools
-- name: Ollama
-  category: tools
-  section: null
-  summary: Get up and running with Llama 2 and other large language models locally
-  url: https://github.com/jmorganca/ollama
-  tags:
-  - tools
 - name: LangSmith
   category: tools
   section: null
@@ -2483,6 +2885,27 @@ entries:
   section: null
   summary: ShareGPT is an open-source Chrome Extension for you to share your wildest ChatGPT conversations with one click.
   url: https://github.com/domeccleston/sharegpt
+  tags:
+  - tools
+- name: Datacircle
+  category: tools
+  section: null
+  summary: Find the best GTM APIs. A free, open API at api.datacircle.dev/v1 and an MCP server that agents call with no key.
+  url: https://datacircle.dev
+  tags:
+  - tools
+- name: Kapitsa
+  category: tools
+  section: null
+  summary: Native C++ LLM inference engine for Apple silicon Macs (Metal kernels and the Neural Engine) that serves OpenAI- and Anthropic-compatible APIs and starts coding agents such as Claude Code, Codex and OpenCode on a local model.
+  url: https://github.com/nace-ai/kapitsa
+  tags:
+  - tools
+- name: Free LLM API Hub
+  category: tools
+  section: null
+  summary: Open dataset (MIT) of free tiers and trial credits for LLM APIs, each entry dated and sourced to the provider's docs, with a no-auth JSON API and an MCP server.
+  url: https://freellmapihub.com/
   tags:
   - tools
 - name: obra/superpowers
@@ -2569,6 +2992,19 @@ entries:
   url: https://github.com/K-Dense-AI/scientific-agent-skills
   tags:
   - skills
+- name: voygr-tech/placecall
+  category: skills
+  section: null
+  summary: Agent skill and hosted MCP server that let a coding agent phone US businesses for bookings and quotes and get back the outcome and transcript.
+  url: https://github.com/voygr-tech/placecall
+  tags:
+  - skills
+  - mcp
+- name: YPipe
+  category: tools
+  summary: Local-first neuro-symbolic AI platform and MCP client by iunera for compact on-premise models with bundled MCP runtimes and scoped RAG.
+  url: https://ypipe.com/
+  tags: [tools, mcp, local-ai]
 - name: tonydzi/second-brain-starter-kit
   category: skills
   section: null
