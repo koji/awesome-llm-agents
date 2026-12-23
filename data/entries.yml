@@ -2956,6 +2956,13 @@ entries:
   url: https://freellmapihub.com/
   tags:
   - tools
+- name: MartLLM
+  category: tools
+  section: null
+  summary: "Paid API marketplace and MCP server for chat plus image, video, music and speech models, with a quote tool that prices each call before it runs and a max_cost ceiling that refuses an over-budget one."
+  url: https://martllm.com/docs/mcp
+  tags:
+  - tools
 - name: obra/superpowers
   category: skills
   section: null
