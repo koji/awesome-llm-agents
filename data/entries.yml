@@ -1409,6 +1409,14 @@ entries:
   section: null
   tags:
   - closed-models
+  name: Gemini Helium
+  summary: Released Dec 18, 2026. $1.50 input / $0.075 cached input / $7.50 output per 1M tokens, flat over the 1M-token context; Google's fast model for high-volume work and parallel subagents, succeeding Gemini 4 Hydrogen at the same price with 40%+ fewer output tokens; free tier on the Gemini API; API model gemini-helium.
+  url: https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/
+  url_label: Google
+- category: closed-models
+  section: null
+  tags:
+  - closed-models
   name: Gemini 4 Neon
   summary: Released Nov 18, 2026. $3 input / $0.15 cached input / $15 output per 1M tokens; frontier-level intelligence with fast task completion for software engineering, knowledge work and science; 1,048,576-token unified context; Gemini API, AI Studio, Antigravity and Gemini app; API model gemini-4-neon.
   url: https://ai.google.dev/gemini-api/docs/models/gemini-4-neon
@@ -1620,6 +1628,46 @@ entries:
   name: Qwen/Qwen4-35B-A3B
   summary: Released Dec 3, 2026. 35B total / 3B active MoE (256 experts, 8 routed + 1 shared) with a vision encoder; first open-weight model on the Qwen4 architecture (hybrid linear and sparse attention, shared with Qwen4-Max), built for efficient long-horizon agentic work; native 1M context; Apache 2.0.
   url: https://huggingface.co/Qwen/Qwen4-35B-A3B
+  url_label: Hugging Face
+- category: open-weight-models
+  section: null
+  tags:
+  - open-weight-models
+  name: PrimeIntellect/INTELLECT-4
+  summary: Released Dec 18, 2026. Open-weight MoE, 284B total / 13B active parameters, 1M-token context, text only; post-trained by Prime Intellect from DeepSeek-V4-Flash-Base and trained natively as a recursive language model for long-running agentic work in its open-source Prime Agent harness, with the prime-rl / verifiers training stack open-sourced alongside; MIT license; hosted on OpenRouter at $0.10 input / $0.01 cached input / $0.40 output per 1M tokens.
+  url: https://huggingface.co/PrimeIntellect/INTELLECT-4
+  url_label: Hugging Face
+- category: open-weight-models
+  section: null
+  tags:
+  - open-weight-models
+  name: nvidia/Nemotron-Labs-Cascade-3-30B-A3B
+  summary: Released Dec 18, 2026. Open-weight hybrid MoE for agentic coding, 31.58B total / ~3B active parameters, 1M-token context (52 layers: 23 Mamba, 23 MoE, 6 attention), post-trained from Nemotron-3-Nano-30B-A3B-Base on nearly 1M agent environments/tasks; NVIDIA-reported Terminal-Bench 2.1 85.3 and SWE-bench Verified 75.7; OpenMDW License Agreement 1.1; BF16 weights ~63.2 GB, single-GPU vLLM serving recipe (H100/H200).
+  url: https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B
+  url_label: Hugging Face
+- category: open-weight-models
+  section: null
+  tags:
+  - open-weight-models
+  name: Mistral 5 Flash (Preview)
+  summary: Released Dec 17, 2026. $0.21 input / $0.025 cached input / $0.60 output per 1M tokens; open-weight MoE preview co-pretrained with NVIDIA, 422.1B total / 24.1B active parameters, 1M-token context, text and image input; Mistral 5 Ecosystem Open-Weight License (modified MIT; separate commercial license for model-hosting businesses and groups over $1B revenue); weights at mistralai/NemoChonk-Flash-422B-A24B-Preview; API model mistral-5-flash.
+  url: https://mistral.ai/news/mistral-5/
+  url_label: Mistral
+- category: open-weight-models
+  section: null
+  tags:
+  - open-weight-models
+  name: Mistral 5 Nano (Preview)
+  summary: Released Dec 17, 2026. $0.105 input / $0.0125 cached input / $0.30 output per 1M tokens; open-weight MoE preview co-pretrained with NVIDIA, 95.2B total / 6.7B active parameters, 1M-token context, text and image input; Mistral 5 Ecosystem Open-Weight License (modified MIT; separate commercial license for model-hosting businesses and groups over $1B revenue); weights at mistralai/NemoChonk-Nano-95B-A7B-Preview; API model mistral-5-nano.
+  url: https://mistral.ai/news/mistral-5/
+  url_label: Mistral
+- category: open-weight-models
+  section: null
+  tags:
+  - open-weight-models
+  name: perplexity-ai/hydra-1-flash
+  summary: Released Dec 16, 2026. Open-weight MoE for single-agent and multi-agent web research, 321B total parameters, 8 of 288 experts active per token; post-trained by Perplexity from GLM-5.3-Flash with pure asynchronous RL (about 212B trained tokens, no supervision on inter-agent messages); peers share the same weights, search and run code in a JavaScript sandbox, and coordinate over a shared message board via the open-source Rust harness; Vals AI Legal Research Bench v2 #1 open-weight model as of Dec 16 (55.77% at $0.09/task); merged FP8-GPTQ weights, MIT license.
+  url: https://huggingface.co/perplexity-ai/hydra-1-flash
   url_label: Hugging Face
 - category: open-weight-models
   section: null
