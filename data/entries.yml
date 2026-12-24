@@ -961,6 +961,14 @@ entries:
   section: null
   tags:
   - closed-models
+  name: OpenAI GPT-Ada
+  summary: Announced Dec 21, 2026. First model in OpenAI Voyager, an invitation-only program giving selected companies and research organizations access to unreleased frontier models; text, image and audio input, applied to chip design, GPU programming and robotics; no public price, context window or ChatGPT/API availability.
+  url: https://community.openai.com/t/introducing-openai-voyager-and-gpt-ada/1444596
+  url_label: OpenAI
+- category: closed-models
+  section: null
+  tags:
+  - closed-models
   name: OpenAI GPT-6.3 Astra
   summary: Released Dec 11, 2026. $8.00 input / $0.40 cached input / $40.00 output per 1M tokens (unchanged from GPT-6.2 Astra); OpenAI's flagship, the first Astra to perceive motion and sound directly, with a persistent mode in Codex and the Responses API for day-long tasks; 1,050,000-token context; API model gpt-6.3-astra.
   url: https://openai.com/index/introducing-gpt-6-3-astra/
@@ -980,6 +988,14 @@ entries:
   name: OpenAI GPT-6.2 Sol
   summary: Released Nov 17, 2026. $2 input / $0.10 cached input / $10 output per 1M tokens, unchanged from GPT-6.1 Sol; OpenAI's efficient, versatile model for everyday work, with a 1,050,000-token context window; available in the API, ChatGPT Work and Codex; API model gpt-6.2-sol.
   url: https://developers.openai.com/api/docs/models/gpt-6.2-sol
+  url_label: OpenAI
+- category: closed-models
+  section: null
+  tags:
+  - closed-models
+  name: OpenAI GPT-6.2 Cyber
+  summary: Released Dec 21, 2026. $40 input / $2 cached input / $200 output per 1M tokens (2x GPT-6 Cyber; $80 / $300 above 272K input); cyber-specialized GPT-6.2 Astra variant for authorized vulnerability research, 82.7% on ExploitBench Plus; API model gpt-6.2-cyber, Daybreak Red only with separate model approval.
+  url: https://openai.com/index/introducing-gpt-6-2-cyber/
   url_label: OpenAI
 - category: closed-models
   section: null
@@ -1241,9 +1257,25 @@ entries:
   section: null
   tags:
   - closed-models
+  name: Claude Opus 5.6
+  summary: Released Dec 21, 2026. $4 input / $0.20 cached input / $20 output per 1M tokens (unchanged from Opus 5.5); 1M-token context, 128K max output, always-on adaptive thinking; Anthropic-reported 65 on the Artificial Analysis Intelligence Index, ahead of Fable 5.2 and GPT-6.3 Astra; API model claude-opus-5-6.
+  url: https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6
+  url_label: Anthropic
+- category: closed-models
+  section: null
+  tags:
+  - closed-models
   name: Claude Opus 5.5
   summary: Released Sep 22, 2026. $4 input / $20 output per 1M tokens; 66.4% on Terminal-Bench 4.0 (xhigh effort).
   url: https://www.anthropic.com/news/claude-opus-5-5
+  url_label: Anthropic
+- category: closed-models
+  section: null
+  tags:
+  - closed-models
+  name: Claude Sonnet 5.6
+  summary: Released Dec 21, 2026. $2 input / $0.10 cached input / $10 output per 1M tokens (unchanged from Sonnet 5.5); 1M-token context, 128K max output, always-on adaptive thinking; new default model on the Free plan on claude.ai; API model claude-sonnet-5-6.
+  url: https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6
   url_label: Anthropic
 - category: closed-models
   section: null
@@ -1756,6 +1788,14 @@ entries:
   name: meta-models/Muse-Glimmer-30B
   summary: Muse Glimmer is a 30-billion-parameter causal language model with a dedicated perception encoder, distilled from Muse Spark and purpose-built for autonomous agentic tasks on consumer hardware. The model integrates multi-step reasoning, reliable tool use, multimodal understanding, and failure recovery into a single model that runs locally without requiring cloud infrastructure or network access.
   url: https://huggingface.co/meta-models/Muse-Glimmer-30B
+  url_label: Hugging Face
+- category: open-weight-models
+  section: null
+  tags:
+  - open-weight-models
+  name: meta-models/Muse-Glimmer-1.5-30B
+  summary: Released Dec 18, 2026. Open-weight dense multimodal model from Meta Superintelligence Labs, ~29.6B parameters (marketed as 30B, including a ~1.8B vision encoder), 1M+ token context, text, image and video input; Apache 2.0; official INT4/NVFP4 quantized checkpoints and DFlash-2 drafters, plus the open-source muse-inference local serving engine.
+  url: https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B
   url_label: Hugging Face
 - category: open-weight-models
   section: null
