@@ -993,6 +993,14 @@ entries:
   section: null
   tags:
   - closed-models
+  name: OpenAI GPT-6.2 Cyber
+  summary: Released Dec 21, 2026. $40 input / $2 cached input / $200 output per 1M tokens (2x GPT-6 Cyber; $80 / $300 above 272K input); cyber-specialized GPT-6.2 Astra variant for authorized vulnerability research, 82.7% on ExploitBench Plus; API model gpt-6.2-cyber, Daybreak Red only with separate model approval.
+  url: https://openai.com/index/introducing-gpt-6-2-cyber/
+  url_label: OpenAI
+- category: closed-models
+  section: null
+  tags:
+  - closed-models
   name: OpenAI GPT-6 Cyber
   summary: "Released Nov 5, 2026. $20 input / $2 cached / $100 output per 1M tokens; cyber-specialized GPT-6 Astra variant for authorized vulnerability research; 48.5% on ExploitGym (vs GPT-5.6 Cyber 32.1%); rated Critical for cybersecurity; API model gpt-6-cyber, restricted to approved Daybreak Red customers."
   url: https://openai.com/index/introducing-gpt-6-cyber/
