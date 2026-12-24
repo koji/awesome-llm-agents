@@ -45,3 +45,8 @@ https://freellmapihub.com/
 
 Local-first neuro-symbolic AI platform and MCP client by iunera for compact on-premise models with bundled MCP runtimes and scoped RAG.  
 https://ypipe.com/
+
+## ai-panel
+
+MIT-licensed self-hosted AI API gateway and token relay in Go (Kratos) with a React UI, providing OpenAI- and Anthropic-compatible APIs, multi-upstream key-pool failover, rate limits, and prepaid usage billing.  
+https://github.com/ai-dashboad/ai-panel
