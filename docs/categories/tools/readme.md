@@ -45,3 +45,8 @@ https://freellmapihub.com/
 
 Local-first neuro-symbolic AI platform and MCP client by iunera for compact on-premise models with bundled MCP runtimes and scoped RAG.  
 https://ypipe.com/
+
+## agentest
+
+Offline, deterministic tests for AI agents from recorded traces, no LLM judge.  
+https://github.com/srpadmanabhuni/agentest

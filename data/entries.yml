@@ -3053,3 +3053,8 @@ entries:
   summary: Local-first neuro-symbolic AI platform and MCP client by iunera for compact on-premise models with bundled MCP runtimes and scoped RAG.
   url: https://ypipe.com/
   tags: [tools, mcp, local-ai]
+- name: agentest
+  category: tools
+  summary: Offline, deterministic tests for AI agents from recorded traces, no LLM judge.
+  url: https://github.com/srpadmanabhuni/agentest
+  tags: [tools, testing, evaluation, agents]
