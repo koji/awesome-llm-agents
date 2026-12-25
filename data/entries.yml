@@ -3088,6 +3088,15 @@ entries:
   tags:
   - skills
   - mcp
+- name: ztxtech/aion
+  category: skills
+  section: null
+  summary: Time-series research harness with a standalone forecast-audit agent skill for checking forecast coverage, shared evaluation samples, and paired errors.
+  url: https://github.com/ztxtech/aion
+  tags:
+  - skills
+  - time-series
+  - forecasting
 - name: YPipe
   category: tools
   summary: Local-first neuro-symbolic AI platform and MCP client by iunera for compact on-premise models with bundled MCP runtimes and scoped RAG.
