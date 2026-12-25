@@ -957,6 +957,15 @@ entries:
   url: https://github.com/punkpeye/awesome-mcp-servers
   tags:
   - mcp
+- name: martllm.com/docs/mcp
+  category: mcp
+  section: null
+  summary: 'Hosted MCP server for image, video, music and speech generation on one prepaid account: search models, price a call, then generate. The price tools need no key; generating does.'
+  url: https://martllm.com/docs/mcp
+  tags:
+  - mcp
+  - media
+  - mcp
 - category: closed-models
   section: null
   tags:
