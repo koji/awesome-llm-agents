@@ -16,6 +16,11 @@ https://github.com/ItzCrazyKns/Perplexica
 LangSmith lets you export data to common formats such as CSV or JSONL directly in the web app.  
 https://smith.langchain.com/
 
+## NeoMundi for Microsoft Agent Framework
+
+Python chat middleware measures the latency of individual model calls and reports when the provider omits token usage. Live measurements require a NeoMundi API key.  
+https://github.com/neomundi-io/neomundi-integrations/tree/main/integrations/agent-framework
+
 ## gpt-repository-loader
 
 gpt-repository-loader is a command-line tool that converts the contents of a Git repository into a text format, preserving the structure of the files and file contents.  

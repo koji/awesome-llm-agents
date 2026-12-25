@@ -2961,6 +2961,15 @@ entries:
   url: https://smith.langchain.com/
   tags:
   - tools
+- name: NeoMundi for Microsoft Agent Framework
+  category: tools
+  section: null
+  summary: Python chat middleware measures the latency of individual model calls and reports when the provider omits token usage. Live measurements require a NeoMundi API key.
+  url: https://github.com/neomundi-io/neomundi-integrations/tree/main/integrations/agent-framework
+  tags:
+  - tools
+  - python
+  - middleware
 - name: gpt-repository-loader
   category: tools
   section: null
