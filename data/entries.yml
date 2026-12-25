@@ -3093,3 +3093,10 @@ entries:
   summary: Local-first neuro-symbolic AI platform and MCP client by iunera for compact on-premise models with bundled MCP runtimes and scoped RAG.
   url: https://ypipe.com/
   tags: [tools, mcp, local-ai]
+- name: tonydzi/second-brain-starter-kit
+  category: skills
+  section: null
+  summary: Skills for Claude Code and Codex shipped as a plugin marketplace, with opt-in MCP memory and vault templates.
+  url: https://github.com/tonydzi/second-brain-starter-kit
+  tags:
+  - skills

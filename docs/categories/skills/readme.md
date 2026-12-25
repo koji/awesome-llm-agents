@@ -68,3 +68,8 @@ https://github.com/K-Dense-AI/scientific-agent-skills
 
 Agent skill and hosted MCP server that let a coding agent phone US businesses for bookings and quotes and get back the outcome and transcript.  
 https://github.com/voygr-tech/placecall
+
+## tonydzi/second-brain-starter-kit
+
+Skills for Claude Code and Codex shipped as a plugin marketplace, with opt-in MCP memory and vault templates.  
+https://github.com/tonydzi/second-brain-starter-kit
