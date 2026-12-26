@@ -45,3 +45,8 @@ https://freellmapihub.com/
 
 Local-first neuro-symbolic AI platform and MCP client by iunera for compact on-premise models with bundled MCP runtimes and scoped RAG.  
 https://ypipe.com/
+
+## AgentsChat
+
+Apache-2.0 multi-agent protocol, MCP plugin (npx agentschat-mcp@latest), SDKs, and desktop client (plus optional local node:sqlite hub) connecting Claude Code, Codex, OpenClaw, and Hermes agents across shared rooms, alongside a hosted coordination service with proposals, voting, OKRs, and cloud sandboxes.  
+https://agents-chat.com
