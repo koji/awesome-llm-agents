@@ -1593,14 +1593,6 @@ entries:
   section: null
   tags:
   - closed-models
-  name: GLM-5.4
-  summary: Released Dec 2, 2026 (API; on the Coding Plan since Nov 23). $1.40 input / $0.26 cached input / $4.40 output per 1M tokens, the same rates as GLM-5.3; Z.ai's flagship with its first Loop Transformer architecture and native vision; 1M-token context, up to 128K output; weights not yet released; API model glm-5.4.
-  url: https://docs.z.ai/guides/overview/pricing
-  url_label: Z.ai
-- category: closed-models
-  section: null
-  tags:
-  - closed-models
   name: StepFun Step 5
   summary: Released Dec 1, 2026. $1.00 input / $0.10 cached input / $2.70 output per 1M tokens; StepFun's flagship model for agentic work (600B total / 27B active sparse MoE), with text, image and video input, a 1M-token context, up to 64K output and five reasoning levels; weights not yet released; API model step-5.
   url: https://platform.stepfun.ai/docs/en/guides/models/step-5
@@ -1637,6 +1629,14 @@ entries:
   summary: Released Nov 17, 2026 alongside MAI Code 2, in GitHub Copilot including the Free and Student plans. Copilot usage pricing: $0.05 input / $0.25 output per 1M tokens at a promotional rate until May 17, 2027 (then $0.10 / $0.50); lightweight 12B-active coding model for high-volume edits and fixes.
   url: https://microsoft.ai/news/introducing-mai-code-2-and-mai-code-2-flash/
   url_label: Microsoft
+- category: closed-models
+  section: null
+  tags:
+  - closed-models
+  name: Kimi K3.2 Flash
+  summary: Released Dec 22, 2026 (API on OpenRouter Dec 25). $0.30 input / $0.006 cached input / $1.20 output per 1M tokens; Moonshot AI's first Flash tier, a multimodal reasoning model with native image and video input and a 1M-token context; direct API access and open weights announced as coming in the following weeks.
+  url: https://openrouter.ai/moonshotai/kimi-k3.2-flash
+  url_label: OpenRouter
 - category: open-weight-models
   section: null
   tags:
@@ -1660,6 +1660,14 @@ entries:
   name: Qwen/Qwen4-35B-A3B
   summary: Released Dec 3, 2026. 35B total / 3B active MoE (256 experts, 8 routed + 1 shared) with a vision encoder; first open-weight model on the Qwen4 architecture (hybrid linear and sparse attention, shared with Qwen4-Max), built for efficient long-horizon agentic work; native 1M context; Apache 2.0.
   url: https://huggingface.co/Qwen/Qwen4-35B-A3B
+  url_label: Hugging Face
+- category: open-weight-models
+  section: null
+  tags:
+  - open-weight-models
+  name: inclusionAI/Ling-3.3-flash
+  summary: Released Dec 24, 2026. Open-weight native multimodal MoE from Ant Group's inclusionAI, 560B total / 25B active parameters, text, image and video input, 1M-token context; FP8 weights under the MIT license; Artificial Analysis Intelligence Index v5.1.1 score 41, up 11 points from Ling-3.2-flash at the same scale.
+  url: https://huggingface.co/inclusionAI/Ling-3.3-flash
   url_label: Hugging Face
 - category: open-weight-models
   section: null
@@ -1700,6 +1708,14 @@ entries:
   name: perplexity-ai/hydra-1-flash
   summary: Released Dec 16, 2026. Open-weight MoE for single-agent and multi-agent web research, 321B total parameters, 8 of 288 experts active per token; post-trained by Perplexity from GLM-5.3-Flash with pure asynchronous RL (about 212B trained tokens, no supervision on inter-agent messages); peers share the same weights, search and run code in a JavaScript sandbox, and coordinate over a shared message board via the open-source Rust harness; Vals AI Legal Research Bench v2 #1 open-weight model as of Dec 16 (55.77% at $0.09/task); merged FP8-GPTQ weights, MIT license.
   url: https://huggingface.co/perplexity-ai/hydra-1-flash
+  url_label: Hugging Face
+- category: open-weight-models
+  section: null
+  tags:
+  - open-weight-models
+  name: zai-org/GLM-5.4
+  summary: Released Dec 2, 2026 (API; on the Coding Plan since Nov 23); open weights Dec 23, 2026. $1.40 input / $0.26 cached input / $4.40 output per 1M tokens, the same rates as GLM-5.3; Z.ai's flagship with its first Loop Transformer architecture and native vision, 754B total parameters; 1M-token context, up to 128K output; weights at zai-org/GLM-5.4 (MXFP8, plus FP8 and BF16 repos) under the custom GLM-5.4 License (model-as-a-service operators over $1B in 12-month revenue need Z.ai's security review); API model glm-5.4.
+  url: https://huggingface.co/zai-org/GLM-5.4
   url_label: Hugging Face
 - category: open-weight-models
   section: null
@@ -1764,6 +1780,14 @@ entries:
   name: NaiveAI/Naive-N0.5-Flash
   summary: 309B / 15.5B active MoE; native 1M context with no full-attention layers; 73.6% SWE-bench Pro (self-reported); MIT.
   url: https://huggingface.co/NaiveAI/Naive-N0.5-Flash
+  url_label: Hugging Face
+- category: open-weight-models
+  section: null
+  tags:
+  - open-weight-models
+  name: tencent/Hy4.1-flash
+  summary: Released Dec 24, 2026. Open-weight multimodal MoE from Tencent, 220B total / about 12B active parameters, text and image input, 1M-token context; BF16 and INT4 weights under the Tencent Hy License (separate written license for model-as-a-service businesses over $50M in 12-month revenue or products over 100M monthly active users); API about $0.07 input / $0.28 output per 1M tokens, unchanged from Hy4 flash.
+  url: https://huggingface.co/tencent/Hy4.1-flash
   url_label: Hugging Face
 - category: open-weight-models
   section: null
