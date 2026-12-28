@@ -45,3 +45,8 @@ https://freellmapihub.com/
 
 Local-first neuro-symbolic AI platform and MCP client by iunera for compact on-premise models with bundled MCP runtimes and scoped RAG.  
 https://ypipe.com/
+
+## LLM Skill Factory
+
+Local studio and CLI that generates SKILL.md agent skills, versions them as plain files, and measures whether each one beats the base model on a held-out prompt set with a bootstrap 95% confidence interval.  
+https://github.com/Mine-FNL/LLM-Skill-Factory-Tool
