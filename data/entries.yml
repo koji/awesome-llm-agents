@@ -1665,9 +1665,25 @@ entries:
   section: null
   tags:
   - open-weight-models
+  name: OpenMOSS-Team/ETA-RL-27B
+  summary: Released Dec 26, 2026. 27B multimodal robotics agent from OpenMOSS / Shanghai Innovation Institute, fine-tuned from Qwen3.8-27B with simulation-only RL and no human demonstrations; Apache-2.0 weights, no real-robot results published yet.
+  url: https://huggingface.co/OpenMOSS-Team/ETA-RL-27B
+  url_label: Hugging Face
+- category: open-weight-models
+  section: null
+  tags:
+  - open-weight-models
   name: inclusionAI/Ling-3.3-flash
   summary: Released Dec 24, 2026. Open-weight native multimodal MoE from Ant Group's inclusionAI, 560B total / 25B active parameters, text, image and video input, 1M-token context; FP8 weights under the MIT license; Artificial Analysis Intelligence Index v5.1.1 score 41, up 11 points from Ling-3.2-flash at the same scale.
   url: https://huggingface.co/inclusionAI/Ling-3.3-flash
+  url_label: Hugging Face
+- category: open-weight-models
+  section: null
+  tags:
+  - open-weight-models
+  name: FermionResearch/Neutrino-2
+  summary: Released Dec 23, 2026. Fermion Research's 4.80GB compression of Thinking Machines Lab's 26.4B Inkling-2-Mini, vendor-reported 98.8% benchmark retention; weights under Fermion Community License 1.1 (free commercial use only below $1M revenue and funding) and runnable only in Fermion's closed runtime.
+  url: https://huggingface.co/FermionResearch/Neutrino-2
   url_label: Hugging Face
 - category: open-weight-models
   section: null
@@ -2260,6 +2276,14 @@ entries:
   name: google/gemma-4-E4B
   summary: Gemma is a family of open models built by Google DeepMind. Gemma 4 models are multimodal, handling text and image input (with audio supported on small models) and generating text output. This release includes open-weights models in both pre-trained and instruction-tuned variants. Gemma 4 features a context window of up to 256K tokens and maintains multilingual support in over 140 languages.
   url: https://huggingface.co/google/gemma-4-E4B
+  url_label: Hugging Face
+- category: small-models
+  section: null
+  tags:
+  - small-models
+  name: LiquidAI/LFM3-1.7B
+  summary: Released Oct 27, 2026. Liquid AI's LFM3 edge family: 1.7B text model and 2B vision variant (LFM3-VL-2B) under the LFM Open License v1.0 (commercial use below $10M revenue); Dec 21 DFlash2 drafters reach a vendor-reported 1,353 tok/s on M5 Max.
+  url: https://huggingface.co/LiquidAI/LFM3-1.7B
   url_label: Hugging Face
 - category: small-models
   section: null
