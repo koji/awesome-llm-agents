@@ -68,3 +68,8 @@ https://github.com/K-Dense-AI/scientific-agent-skills
 
 Agent skill and hosted MCP server that let a coding agent phone US businesses for bookings and quotes and get back the outcome and transcript.  
 https://github.com/voygr-tech/placecall
+
+## healthvietnam/healthvietnam.com
+
+5 installable clinical and nutrition Agent Skills (SKILL.md), a 15-language medical reference directory, 16 free browser-private clinical calculators, and a zero-auth Remote MCP server (https://healthvietnam.com/mcp).  
+https://github.com/healthvietnam/healthvietnam.com
