@@ -16,3 +16,4 @@ Guides, prompt collections, and learning resources for prompt design.
 | Prompts                          | Collection of ChatGPT prompts                 | https://prompts.chat/                                        |
 | ChatGPT & Bing AI Prompts        | Prompts for both ChatGPT and Bing AI          | https://github.com/yokoffing/ChatGPT-Prompts#chatgpt-prompts |
 | Learn Prompting                  | Free, open-source guide on prompt engineering | https://github.com/trigaten/Learn_Prompting                  |
+| Finance AI Templates             | Specialized finance prompts (English/Spanish) | https://github.com/dapehe94/finance-ai-templates             |
