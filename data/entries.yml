@@ -509,6 +509,13 @@ entries:
   url: https://github.com/dice2o/BingGPT
   tags:
   - desktop-applications
+- name: Superagent
+  category: desktop-applications
+  section: null
+  summary: Open-source desktop app for macOS (Windows in beta) that runs Claude Code, Codex and Antigravity agents in parallel, each on its own git worktree.
+  url: https://github.com/pungme/superagent-desktop
+  tags:
+  - desktop-applications
 - category: ide-and-cli
   section: IDE
   tags:
