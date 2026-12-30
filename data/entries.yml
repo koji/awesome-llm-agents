@@ -2289,6 +2289,14 @@ entries:
   section: null
   tags:
   - small-models
+  name: llm-jp/sci-llm-jp-4-8b-thinking
+  summary: Released Dec 27, 2026. NII LLM-jp's 8B Japanese-English reasoning model for academic research, Apache-2.0 with a 65,536-token context; vendor-reported SciBench 64.9 ahead of Qwen3-8B's 59.9, positioned as a research release not for production use, safety benchmarks not yet run.
+  url: https://huggingface.co/llm-jp/sci-llm-jp-4-8b-thinking
+  url_label: Hugging Face
+- category: small-models
+  section: null
+  tags:
+  - small-models
   name: LFM2.5-1.2B-Instruct
   summary: LFM2.5 is a new family of hybrid models designed for on-device deployment. It builds on the LFM2 architecture with extended pre-training and reinforcement learning.
   url: https://huggingface.co/LiquidAI/LFM2.5-1.2B-Instruct
@@ -2501,6 +2509,14 @@ entries:
   summary: Three Apache-2.0 4B decision models for English, Turkish and German that answer Choice, Score and Noul questions with calibrated probabilities through the Jev API and run on a CPU in about 3 GB of RAM.
   url: https://github.com/mertkayacs/jevalt
   url_label: GitHub
+- category: decision-models
+  section: null
+  tags:
+  - decision-models
+  name: MOBIUS-1 / MOBIUS-1 Flash
+  summary: Released Dec 24, 2026 (Flash Dec 28). vLLM Semantic Router's Apache-2.0 decision models (30B / 9B) that generate no text, answering typed questions about text, images, PDFs and video with calibrated probabilities via a /v1/decisions endpoint; Flash is a loop transformer (12 of 32 layers run twice) whose INT4 build fits a 12 GB card at 6.4 GiB, vendor-reported 93.1% on Decision Bench (BF16), native vLLM/SGLang/Ollama support still pending.
+  url: https://huggingface.co/vllm-sr/mobius-1-flash-FP8
+  url_label: Hugging Face
 - category: decision-models
   section: null
   tags:
