@@ -45,3 +45,8 @@ https://freellmapihub.com/
 
 Local-first neuro-symbolic AI platform and MCP client by iunera for compact on-premise models with bundled MCP runtimes and scoped RAG.  
 https://ypipe.com/
+
+## Google AI Overview Scraper (Apify)
+
+Unofficial Google AI Overview scraper on Apify that gives agents the overview text and its cited sources as JSON, over an API or hosted MCP.  
+https://apify.com/johnvc/google-ai-overview-api
