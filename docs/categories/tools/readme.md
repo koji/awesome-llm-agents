@@ -45,3 +45,8 @@ https://freellmapihub.com/
 
 Local-first neuro-symbolic AI platform and MCP client by iunera for compact on-premise models with bundled MCP runtimes and scoped RAG.  
 https://ypipe.com/
+
+## 9RouterX
+
+MIT-licensed single-binary Go self-hosted LLM gateway and token saver with an embedded dashboard, routing across 416 provider entries behind OpenAI- and Anthropic-compatible endpoints.  
+https://github.com/yanstd888/9routerx
