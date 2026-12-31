@@ -1637,6 +1637,14 @@ entries:
   summary: Released Dec 22, 2026 (API on OpenRouter Dec 25). $0.30 input / $0.006 cached input / $1.20 output per 1M tokens; Moonshot AI's first Flash tier, a multimodal reasoning model with native image and video input and a 1M-token context; direct API access and open weights announced as coming in the following weeks.
   url: https://openrouter.ai/moonshotai/kimi-k3.2-flash
   url_label: OpenRouter
+- category: closed-models
+  section: null
+  tags:
+  - closed-models
+  name: Arka 1.3 Max
+  summary: Released Dec 31, 2026. $0.10 input / $0.40 output per 1M tokens; 262,144-token context window and up to 65,536 output tokens; text, images and speech in, text out, with tool calling, JSON mode and adjustable reasoning effort; OpenAI-compatible API, model id arka-1.3-max.
+  url: https://builditomi.com/news/arka-1-3-max
+  url_label: BuildItOmi
 - category: open-weight-models
   section: null
   tags:
