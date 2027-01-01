@@ -137,3 +137,8 @@ https://github.com/yoheinakajima/babyagi
 ## babyagi-streamlit
 
 https://github.com/dory111111/babyagi-streamlit
+
+## Ruvo
+
+Local AI agents for Windows and Linux on llama.cpp or Ollama that write and run code, browse in a real browser and work with files, and ask before destructive commands, sending, paying or booking.  
+https://github.com/nri99/ruvo
