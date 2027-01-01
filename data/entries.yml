@@ -1665,6 +1665,22 @@ entries:
   section: null
   tags:
   - open-weight-models
+  name: XingChen-AGI/Xing4.1-Flash
+  summary: Released Dec 30, 2026. China Telecom's open-weight sparse MoE for agentic coding, 285B total / 17B active parameters with a native 1M-token context under Apache-2.0, trained on 8,192 Huawei Ascend 910C chips with MindSpore; vendor-reported SWE-Bench ProMax 65.6 and CyberGym 89.8, with Terminal-Bench 4.1 at 50 via Artificial Analysis; BF16 weights run about 572 GB.
+  url: https://huggingface.co/XingChen-AGI/Xing4.1-Flash
+  url_label: Hugging Face
+- category: open-weight-models
+  section: null
+  tags:
+  - open-weight-models
+  name: inclusionAI/LLaDA3.0-Air-Preview
+  summary: Released Dec 30, 2026. inclusionAI's preview vision-language MoE built on Ling-3.2-Air, 124B total / 5.5B active parameters under the MIT license with a 262,144-token context; Self-Spec decoding drafts token blocks with diffusion and verifies them in one autoregressive pass, vendor-reported 3.27x end-to-end on general tasks in a single-request four-GPU preset, speed and quality measured separately.
+  url: https://huggingface.co/inclusionAI/LLaDA3.0-Air-Preview
+  url_label: Hugging Face
+- category: open-weight-models
+  section: null
+  tags:
+  - open-weight-models
   name: OpenMOSS-Team/ETA-RL-27B
   summary: Released Dec 26, 2026. 27B multimodal robotics agent from OpenMOSS / Shanghai Innovation Institute, fine-tuned from Qwen3.8-27B with simulation-only RL and no human demonstrations; Apache-2.0 weights, no real-robot results published yet.
   url: https://huggingface.co/OpenMOSS-Team/ETA-RL-27B
