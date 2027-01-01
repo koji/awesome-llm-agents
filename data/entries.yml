@@ -313,6 +313,13 @@ entries:
   url: https://ai-agents-stack.netlify.app/
   tags:
   - ai-agents-stack
+- name: Alook
+  category: applications
+  section: null
+  summary: Alook (alook.ai): open-source multiplayer AI team chat for teams, clients & local agents. Connects local Claude Code, Codex, and OpenCode sessions into shared channels with $0 per-seat pricing and zero model markup.
+  url: https://alook.ai/chatgpt-group-chat
+  tags:
+  - applications
 - name: Danswer
   category: applications
   section: null

@@ -6,6 +6,11 @@ Applications and end-user projects built around ChatGPT or adjacent LLM workflow
 
 [Back to README](../../../readme.md)
 
+## Alook
+
+Alook (alook.ai): open-source multiplayer AI team chat for teams, clients & local agents. Connects local Claude Code, Codex, and OpenCode sessions into shared channels with $0 per-seat pricing and zero model markup.  
+https://alook.ai/chatgpt-group-chat
+
 ## Danswer
 
 Danswer allows you to ask natural language questions against internal documents and get back reliable answers backed by quotes and references from the source material so that you can always trust what you get back. You can connect to a number of common tools such as Slack, GitHub, Confluence, amongst others.  
