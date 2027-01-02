@@ -569,6 +569,17 @@ entries:
   section: CLI Coding Tools
   tags:
   - cli-coding-tools
+  name: goolux
+  summary: Local-first coding harness with file edits, approvals and local or optional cloud models.
+  extra:
+    usage: Public alpha with terminal, desktop and paired-browser clients
+    cli_native: 'Yes'
+  url: https://github.com/Xnett-Dev/goolux
+  url_label: goolux
+- category: ide-and-cli
+  section: CLI Coding Tools
+  tags:
+  - cli-coding-tools
   name: Claude Code
   summary: Agentic coding, autonomous edits, deep context, Anthropic models
   extra:
