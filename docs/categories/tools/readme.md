@@ -41,6 +41,11 @@ https://github.com/nace-ai/kapitsa
 Open dataset (MIT) of free tiers and trial credits for LLM APIs, each entry dated and sourced to the provider's docs, with a no-auth JSON API and an MCP server.  
 https://freellmapihub.com/
 
+## MartLLM
+
+Paid API marketplace and MCP server for chat plus image, video, music and speech models, with a quote tool that prices each call before it runs and a max_cost ceiling that refuses an over-budget one.  
+https://martllm.com/docs/mcp
+
 ## YPipe
 
 Local-first neuro-symbolic AI platform and MCP client by iunera for compact on-premise models with bundled MCP runtimes and scoped RAG.  
