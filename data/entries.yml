@@ -1637,6 +1637,14 @@ entries:
   summary: Released Dec 22, 2026 (API on OpenRouter Dec 25). $0.30 input / $0.006 cached input / $1.20 output per 1M tokens; Moonshot AI's first Flash tier, a multimodal reasoning model with native image and video input and a 1M-token context; direct API access and open weights announced as coming in the following weeks.
   url: https://openrouter.ai/moonshotai/kimi-k3.2-flash
   url_label: OpenRouter
+- category: closed-models
+  section: null
+  tags:
+  - closed-models
+  name: Grok 5 Beta
+  summary: Released Dec 31, 2026 in closed beta. SpaceX Super Intelligence's 1.8T-parameter looped transformer; Artificial Analysis Intelligence Index 60, up from Grok 4.7's 34; API list $2 input / $0.20 cached / $6 output per 1M tokens, 50% off during beta; Ultra subscribers and approved testers only.
+  url: https://grokshelf.com/news/grok-5-beta
+  url_label: GrokShelf
 - category: open-weight-models
   section: null
   tags:
@@ -1660,6 +1668,30 @@ entries:
   name: Qwen/Qwen4-35B-A3B
   summary: Released Dec 3, 2026. 35B total / 3B active MoE (256 experts, 8 routed + 1 shared) with a vision encoder; first open-weight model on the Qwen4 architecture (hybrid linear and sparse attention, shared with Qwen4-Max), built for efficient long-horizon agentic work; native 1M context; Apache 2.0.
   url: https://huggingface.co/Qwen/Qwen4-35B-A3B
+  url_label: Hugging Face
+- category: open-weight-models
+  section: null
+  tags:
+  - open-weight-models
+  name: riverai-org/River-1-Base
+  summary: Released Dec 31, 2026. River AI's open-weight base model, 2.66T total / 52.8B active parameters with a native 1M-token context, pretrained by a four-person team in about 60 days on 2,304 GB300 GPUs (vendor-reported, ~$7.5M compute); pure base checkpoint with no instruction tuning, under the custom River Open Model License requiring derivatives to keep "River" in their name; checkpoint is about 4.96 TiB.
+  url: https://river.ai/river-1-base
+  url_label: River AI
+- category: open-weight-models
+  section: null
+  tags:
+  - open-weight-models
+  name: Agnes-AI/Agnes-3.1-Pro
+  summary: Released Dec 31, 2026. Agnes AI's open-weight multimodal MoE, about 147B language-model parameters / 8.3B active plus a 51B host-memory n-gram table (about 198B total), text, image and video input, 1M-token context via YaRN, native tool calling; Qwen Community License 1.0; vendor-reported DeepSWE 1.1 score 79.6 from internal evaluation with no independent check yet; BF16 weights about 396 GB.
+  url: https://huggingface.co/Agnes-AI/Agnes-3.1-Pro
+  url_label: Hugging Face
+- category: open-weight-models
+  section: null
+  tags:
+  - open-weight-models
+  name: Agnes-AI/Agnes-3.1-Flash
+  summary: Released Dec 31, 2026. Agnes AI's smaller open-weight multimodal MoE, about 42B language-model parameters / 4.4B active plus a 20B host-memory n-gram table, 1M-token context, native tool calling, under Apache-2.0; vendor-reported DeepSWE 1.1 score 73.45; needs about 84 GB of GPU memory plus 41 GB of host RAM.
+  url: https://huggingface.co/Agnes-AI/Agnes-3.1-Flash
   url_label: Hugging Face
 - category: open-weight-models
   section: null
