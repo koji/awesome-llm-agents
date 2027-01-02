@@ -3041,6 +3041,14 @@ entries:
   name: Learn Prompting
   summary: Free, open-source guide on prompt engineering
   url: https://github.com/trigaten/Learn_Prompting
+- category: prompt-engineering
+  section: null
+  tags:
+  - prompts
+  - finance
+  name: Finance AI Templates
+  summary: Specialized finance prompts (English/Spanish)
+  url: https://github.com/dapehe94/finance-ai-templates
 - category: prototyping
   section: null
   tags: []
